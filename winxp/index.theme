@@ -3,7 +3,7 @@ Name=New-WinXP
 Comment=New and organised WinXP theme
 Example=user-desktop
 #Inherits=Chicago95,Redmond97,hicolor,Faenza,Oxygen,Breeze,Crystal,Nuvola,Crystal SVG,Nuvola theme
-Inherits=SE98,Ehicolor,Adwaita,Breeze
+Inherits=SE98,Ehicolor,Adwaita,breeze
 
 FollowsColorScheme=true
 
@@ -26,7 +26,7 @@ LockOverlay=lock_overlay
 
 #Directory list
 
-Directories=actions/8,actions/16,actions/22,actions/24,actions/32,actions/48,actions/64,actions/72,actions/96,actions/128,actions/scalable,animations/10,animations/16,animations/22,animations/24,animations/32,animations/48,animations/64,animations/128,apps/16,apps/22,apps/24,apps/32,apps/48,apps/64,apps/72,apps/96,apps/128,apps/160,apps/192,apps/256,apps/1024,categories/16,categories/22,categories/24,categories/32,categories/48,categories/64,devices/16,devices/22,devices/24,devices/32,devices/48,devices/64,devices/72,devices/96,devices/128,devices/160,devices/192,devices/256,devices/scalable,emblems/8,emblems/10,emblems/16,emblems/22,emblems/24,emblems/32,emblems/48,emblems/64,emblems/scalable,emotes/16,emotes/32,mimes/16,mimes/22,mimes/24,mimes/32,mimes/48,mimes/64,mimes/72,mimes/96,mimes/128,mimes/160,mimes/192,mimes/256,mimes/1024,places/16,places/22,places/24,places/32,places/48,places/64,places/96,places/72,places/128,places/160,places/192,places/256,places/1024,places/scalable,status/8,status/12,status/16,status/22,status/24,status/32,status/48,status/64,status/72,status/96,status/128,status/160,status/scalable,stock/16,stock/22,stock/24,stock/32,stock/48,stock/scalable,tools/22
+Directories=actions/8,actions/16,actions/22,actions/24,actions/32,actions/48,actions/64,actions/72,actions/96,actions/128,actions/160,actions/192,actions/256,actions/1024,animations/10,animations/16,animations/22,animations/24,animations/32,animations/48,animations/64,animations/128,apps/16,apps/22,apps/24,apps/32,apps/48,apps/64,apps/72,apps/96,apps/128,apps/160,apps/192,apps/256,apps/1024,categories/16,categories/22,categories/24,categories/32,categories/48,categories/64,categories/72,categories/96,categories/128,categories/160,categories/192,categories/256,categories/1024,devices/16,devices/22,devices/24,devices/32,devices/48,devices/64,devices/72,devices/96,devices/128,devices/160,devices/192,devices/256,devices/1024,emblems/8,emblems/10,emblems/16,emblems/22,emblems/24,emblems/32,emblems/48,emblems/64,emotes/16,emotes/32,mimes/16,mimes/22,mimes/24,mimes/32,mimes/48,mimes/64,mimes/72,mimes/96,mimes/128,mimes/160,mimes/192,mimes/256,mimes/1024,places/16,places/22,places/24,places/32,places/48,places/64,places/96,places/72,places/128,places/160,places/192,places/256,places/1024,status/8,status/12,status/16,status/22,status/24,status/32,status/48,status/64,status/72,status/96,status/128,status/160,status/192,status/256,status/1024,stock/16,stock/22,stock/24,stock/32,stock/48,tools/22,actions/scalable,apps/scalable,categories/scalable,devices/scalable,mimes/scalable,places/scalable,status/scalable
 
 [actions/8]
 Size=8
@@ -79,12 +79,25 @@ Size=128
 Context=Actions
 Type=Fixed
 
-[actions/scalable]
-Size=48
-MinSize=48
-MaxSize=256
+[actions/160]
+Size=160
 Context=Actions
-Type=Scalable
+Type=Fixed
+
+[actions/192]
+Size=192
+Context=Actions
+Type=Fixed
+
+[actions/256]
+Size=256
+Context=Actions
+Type=Fixed
+
+[actions/1024]
+Size=1024
+Context=Actions
+Type=Fixed
 
 [animations/10]
 Size=10
@@ -221,6 +234,41 @@ Size=64
 Context=Categories
 Type=Fixed
 
+[categories/72]
+Size=72
+Context=Categories
+Type=Fixed
+
+[categories/96]
+Size=96
+Context=Categories
+Type=Fixed
+
+[categories/128]
+Size=128
+Context=Categories
+Type=Fixed
+
+[categories/160]
+Size=160
+Context=Categories
+Type=Fixed
+
+[categories/192]
+Size=192
+Context=Categories
+Type=Fixed
+
+[categories/256]
+Size=256
+Context=Categories
+Type=Fixed
+
+[categories/1024]
+Size=1024
+Context=Categories
+Type=Fixed
+
 [devices/16]
 Size=16
 Context=Devices
@@ -281,12 +329,10 @@ Size=256
 Context=Devices
 Type=Fixed
 
-[devices/scalable]
-Size=48
-MinSize=64
-MaxSize=256
+[devices/1024]
+Size=1024
 Context=Devices
-Type=Scalable
+Type=Fixed
 
 [emblems/8]
 Size=8
@@ -327,13 +373,6 @@ Type=Fixed
 Size=64
 Context=Emblems
 Type=Fixed
-
-[emblems/scalable]
-Size=48
-MinSize=64
-MaxSize=256
-Context=Emblems
-Type=Scalable
 
 [emotes/16]
 Size=16
@@ -405,6 +444,11 @@ Size=256
 Context=MimeTypes
 Type=Fixed
 
+[mimes/1024]
+Size=1024
+Context=MimeTypes
+Type=Fixed
+
 [places/16]
 Size=16
 Context=Places
@@ -470,13 +514,6 @@ Size=1024
 Context=Places
 Type=Fixed
 
-[places/scalable]
-Size=48
-MinSize=64
-MaxSize=256
-Context=Places
-Type=Scalable
-
 [status/8]
 Size=8
 Context=Status
@@ -537,12 +574,20 @@ Size=160
 Context=Status
 Type=Fixed
 
-[status/scalable]
-Size=48
-MinSize=64
-MaxSize=256
+[status/192]
+Size=192
 Context=Status
-Type=Scalable
+Type=Fixed
+
+[status/256]
+Size=256
+Context=Status
+Type=Fixed
+
+[status/1024]
+Size=1024
+Context=Status
+Type=Fixed
 
 [stock/16]
 Size=16
@@ -569,15 +614,56 @@ Size=48
 Context=Stock
 Type=Fixed
 
-[stock/scalable]
-Size=48
-MinSize=48
-MaxSize=256
-Context=Stock
-Type=Scalable
-
 [tools/22]
 Size=22
 Context=Tools
 Type=Fixed
 
+[actions/scalable]
+Size=64
+MinSize=32
+MaxSize=1024
+Context=Actions
+Type=Scalable
+
+[apps/scalable]
+Size=64
+MinSize=32
+MaxSize=1024
+Context=Applications
+Type=Scalable
+
+[categories/scalable]
+Size=64
+MinSize=32
+MaxSize=1024
+Context=Categories
+Type=Scalable
+
+[devices/scalable]
+Size=64
+MinSize=32
+MaxSize=1024
+Context=Devices
+Type=Scalable
+
+[mimes/scalable]
+Size=64
+MinSize=32
+MaxSize=1024
+Context=MimeTypes
+Type=Scalable
+
+[places/scalable]
+Size=64
+MinSize=32
+MaxSize=1024
+Context=Places
+Type=Scalable
+
+[status/scalable]
+Size=64
+MinSize=32
+MaxSize=1024
+Context=Status
+Type=Scalable

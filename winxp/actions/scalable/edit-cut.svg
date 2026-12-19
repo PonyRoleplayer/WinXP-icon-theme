@@ -1,57 +1,23 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   id="svg340"
-   width="128px"
-   version="1.1"
-   height="128px"
-   sodipodi:docname="chicago95_tmp_file.svg"
-   inkscape:version="0.92.4 (5da689c313, 2019-01-14)">
-  <sodipodi:namedview
-     pagecolor="#ffffff"
-     bordercolor="#666666"
-     borderopacity="1"
-     objecttolerance="10"
-     gridtolerance="10"
-     guidetolerance="10"
-     inkscape:pageopacity="0"
-     inkscape:pageshadow="2"
-     inkscape:window-width="640"
-     inkscape:window-height="480"
-     id="namedview173"
-     showgrid="false"
-     inkscape:zoom="1.84375"
-     inkscape:cx="64"
-     inkscape:cy="64"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="svg340" />
-  <metadata
-     id="metadata344">
-    <rdf:RDF>
-      <cc:Work
-         rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <defs
-     id="defs2" />
-  <path
-     style="fill:#000000"
-     d="M 48 8 L 48 12 L 48 16 L 48 20 L 48 24 L 48 28 L 48 32 L 48 36 L 48 40 L 52 40 L 56 40 L 56 44 L 56 48 L 56 52 L 56 56 L 60 56 L 64 56 L 64 60 L 64 64 L 64 68 L 64 72 L 68 72 L 72 72 L 72 68 L 72 64 L 72 60 L 72 56 L 76 56 L 80 56 L 80 52 L 80 48 L 80 44 L 80 40 L 84 40 L 88 40 L 88 36 L 88 32 L 88 28 L 88 24 L 88 20 L 88 16 L 88 12 L 88 8 L 84 8 L 80 8 L 80 12 L 80 16 L 80 20 L 80 24 L 80 28 L 80 32 L 76 32 L 72 32 L 72 36 L 72 40 L 72 44 L 72 48 L 68 48 L 64 48 L 64 44 L 64 40 L 64 36 L 64 32 L 60 32 L 56 32 L 56 28 L 56 24 L 56 20 L 56 16 L 56 12 L 56 8 L 52 8 L 48 8 z "
-     id="rect150" />
-  <path
-     style="fill:#00007f"
-     d="M 56 64 L 56 68 L 56 72 L 56 76 L 56 80 L 52 80 L 48 80 L 44 80 L 40 80 L 40 84 L 40 88 L 44 88 L 48 88 L 52 88 L 56 88 L 56 92 L 56 96 L 56 100 L 56 104 L 56 108 L 56 112 L 60 112 L 64 112 L 64 108 L 64 104 L 64 100 L 64 96 L 64 92 L 64 88 L 64 84 L 64 80 L 64 76 L 64 72 L 64 68 L 64 64 L 60 64 L 56 64 z M 56 112 L 52 112 L 48 112 L 44 112 L 40 112 L 40 116 L 40 120 L 44 120 L 48 120 L 52 120 L 56 120 L 56 116 L 56 112 z M 40 112 L 40 108 L 40 104 L 40 100 L 40 96 L 40 92 L 40 88 L 36 88 L 32 88 L 32 92 L 32 96 L 32 100 L 32 104 L 32 108 L 32 112 L 36 112 L 40 112 z M 72 64 L 72 68 L 72 72 L 72 76 L 72 80 L 72 84 L 72 88 L 72 92 L 72 96 L 72 100 L 72 104 L 76 104 L 80 104 L 80 100 L 80 96 L 80 92 L 80 88 L 80 84 L 80 80 L 84 80 L 88 80 L 92 80 L 96 80 L 96 76 L 96 72 L 92 72 L 88 72 L 84 72 L 80 72 L 80 68 L 80 64 L 76 64 L 72 64 z M 96 80 L 96 84 L 96 88 L 96 92 L 96 96 L 96 100 L 96 104 L 100 104 L 104 104 L 104 100 L 104 96 L 104 92 L 104 88 L 104 84 L 104 80 L 100 80 L 96 80 z M 96 104 L 92 104 L 88 104 L 84 104 L 80 104 L 80 108 L 80 112 L 84 112 L 88 112 L 92 112 L 96 112 L 96 108 L 96 104 z "
-     id="rect338" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Cut</title>
+<defs>
+<linearGradient id="grad-1" gradientUnits="userSpaceOnUse" x1="436.5" y1="639" x2="474.5" y2="95"><stop offset="0" stop-color="#556583"/><stop offset="1" stop-color="#556583"/></linearGradient>
+<clipPath id="clip-2"><path d="m505.5 602.9l54 5.2c5.8 5.7 10.3 12.2 13.7 19.4 12.2 9 24.5 10.7 39.3 8.3l9.2-9.3 .1-23c-6.9-11.2-16.7-21.6-21.5-34l-22.5-73-223.5-322-53.1-76c-2.4-2-4-1.6-6.7-2.5l-4.5 3.5c-4.9 8.5-2.8 44.2-2.1 55 9.3 150.9 110.4 342.1 217.6 448.4z" clip-rule="evenodd"/></clipPath>
+<linearGradient id="grad-3" gradientUnits="userSpaceOnUse" x1="367.8" y1="421.2" x2="526.2" y2="469.6"><stop offset="0" stop-color="#8e97a8"/><stop offset="0.2188" stop-color="#939bab"/><stop offset="0.8438" stop-color="#b2b7bf"/><stop offset="1" stop-color="#b4b9c1"/></linearGradient>
+<clipPath id="clip-4"><path d="m562.2 629.5l-1 8 7.5 16c5.3 12.1 9.6 24.8 11.2 38 2.2 17.6-1.6 33.7-3.7 51-2.6 21.9-1.7 44.5 3 66 16.4 74.5 75 147 154.3 156.6 24.1 3 49.2-2 70-14.3 36.9-21.9 55.7-63 59.7-104.3 8.2-85.2-45.5-179.7-127.7-208.4-12.8-4.5-26.4-7.2-40-7.7-11-.4-20.5 .6-31-3.6-19.5-7.7-22.9-26.9-37-34.6l-5 .1c-7.4 1.5-55 31-60.3 37.2zm138.5 88c87.5 0 119.4 139.1 31.8 150.1-87.5 0-119.6-139.2-31.8-150.1z" clip-rule="evenodd"/></clipPath>
+<linearGradient id="grad-5" gradientUnits="userSpaceOnUse" x1="533.8" y1="659.6" x2="557.3" y2="928.9"><stop offset="0" stop-color="#035fc8"/><stop offset="0.25" stop-color="#045ac3"/><stop offset="0.8438" stop-color="#0941a9"/><stop offset="1" stop-color="#093fa7"/></linearGradient>
+<linearGradient id="grad-6" gradientUnits="userSpaceOnUse" x1="570.5" y1="639" x2="608.5" y2="95"><stop offset="0" stop-color="#556583"/><stop offset="1" stop-color="#556583"/></linearGradient>
+<clipPath id="clip-7"><path d="m423.2 603.5l.1 23 9.2 9.3c14.8 2.4 27.1 .7 39.3-8.3 3.4-7.2 7.9-13.7 13.7-19.4l54-5.2c107.2-106.3 208.3-297.5 217.6-448.4 .7-10.8 2.8-46.5-2.1-55l-4.5-3.5c-2.7 .9-4.3 .5-6.7 2.5l-53.1 76-223.5 322-22.5 73c-4.8 12.4-14.6 22.8-21.5 34z" clip-rule="evenodd"/></clipPath>
+<linearGradient id="grad-8" gradientUnits="userSpaceOnUse" x1="501.8" y1="421.2" x2="660.2" y2="469.6"><stop offset="0" stop-color="#8e97a8"/><stop offset="0.2188" stop-color="#939bab"/><stop offset="0.8438" stop-color="#b2b7bf"/><stop offset="1" stop-color="#b4b9c1"/></linearGradient>
+<clipPath id="clip-9"><path d="m417.5 592.2c-14.1 7.7-17.5 26.9-37 34.6-10.5 4.2-20 3.2-31 3.6-13.6 .5-27.2 3.2-40 7.7-82.2 28.7-135.9 123.2-127.7 208.4 4 41.3 22.8 82.4 59.7 104.3 20.8 12.3 45.9 17.3 70 14.3 79.3-9.6 137.9-82.1 154.3-156.6 4.7-21.5 5.6-44.1 3-66-2.1-17.3-5.9-33.4-3.7-51 1.6-13.2 5.9-25.9 11.2-38l7.5-16-1-8c-5.3-6.2-52.9-35.7-60.3-37.2l-5-.1zm-80.5 125.3c91 0 70.2 139.5-16.5 150.1-93.4 0-69-141 16.5-150.1z" clip-rule="evenodd"/></clipPath>
+<linearGradient id="grad-10" gradientUnits="userSpaceOnUse" x1="153.8" y1="659.6" x2="177.3" y2="928.9"><stop offset="0" stop-color="#035fc8"/><stop offset="0.25" stop-color="#045ac3"/><stop offset="0.8438" stop-color="#0941a9"/><stop offset="1" stop-color="#093fa7"/></linearGradient>
+</defs>
+<g><title>Group 2</title><g><title>Ellipse 1 copy</title><path d="m505.5 602.9l54 5.2c5.8 5.7 10.3 12.2 13.7 19.4 12.2 9 24.5 10.7 39.3 8.3l9.2-9.3 .1-23c-6.9-11.2-16.7-21.6-21.5-34l-22.5-73-223.5-322-53.1-76c-2.4-2-4-1.6-6.7-2.5l-4.5 3.5c-4.9 8.5-2.8 44.2-2.1 55 9.3 150.9 110.4 342.1 217.6 448.4z" fill="url(#grad-3)"/>
+<g clip-path="url(#clip-2)"><path d="m505.5 602.9l54 5.2c5.8 5.7 10.3 12.2 13.7 19.4 12.2 9 24.5 10.7 39.3 8.3l9.2-9.3 .1-23c-6.9-11.2-16.7-21.6-21.5-34l-22.5-73-223.5-322-53.1-76c-2.4-2-4-1.6-6.7-2.5l-4.5 3.5c-4.9 8.5-2.8 44.2-2.1 55 9.3 150.9 110.4 342.1 217.6 448.4z" fill="none" stroke="url(#grad-1)" stroke-width="32"/></g></g>
+<g><title>Rounded Rectangle 1 copy</title><path d="m562.2 629.5l-1 8 7.5 16c5.3 12.1 9.6 24.8 11.2 38 2.2 17.6-1.6 33.7-3.7 51-2.6 21.9-1.7 44.5 3 66 16.4 74.5 75 147 154.3 156.6 24.1 3 49.2-2 70-14.3 36.9-21.9 55.7-63 59.7-104.3 8.2-85.2-45.5-179.7-127.7-208.4-12.8-4.5-26.4-7.2-40-7.7-11-.4-20.5 .6-31-3.6-19.5-7.7-22.9-26.9-37-34.6l-5 .1c-7.4 1.5-55 31-60.3 37.2zm138.5 88c87.5 0 119.4 139.1 31.8 150.1-87.5 0-119.6-139.2-31.8-150.1z" fill="url(#grad-5)" fill-rule="evenodd"/>
+<g clip-path="url(#clip-4)"><path d="m562.2 629.5l-1 8 7.5 16c5.3 12.1 9.6 24.8 11.2 38 2.2 17.6-1.6 33.7-3.7 51-2.6 21.9-1.7 44.5 3 66 16.4 74.5 75 147 154.3 156.6 24.1 3 49.2-2 70-14.3 36.9-21.9 55.7-63 59.7-104.3 8.2-85.2-45.5-179.7-127.7-208.4-12.8-4.5-26.4-7.2-40-7.7-11-.4-20.5 .6-31-3.6-19.5-7.7-22.9-26.9-37-34.6l-5 .1c-7.4 1.5-55 31-60.3 37.2zm138.5 88c87.5 0 119.4 139.1 31.8 150.1-87.5 0-119.6-139.2-31.8-150.1z" fill="none" stroke="#0a38a0" stroke-width="32"/></g></g>
+<g><title>Ellipse 1</title><path d="m423.2 603.5l.1 23 9.2 9.3c14.8 2.4 27.1 .7 39.3-8.3 3.4-7.2 7.9-13.7 13.7-19.4l54-5.2c107.2-106.3 208.3-297.5 217.6-448.4 .7-10.8 2.8-46.5-2.1-55l-4.5-3.5c-2.7 .9-4.3 .5-6.7 2.5l-53.1 76-223.5 322-22.5 73c-4.8 12.4-14.6 22.8-21.5 34z" fill="url(#grad-8)"/>
+<g clip-path="url(#clip-7)"><path d="m423.2 603.5l.1 23 9.2 9.3c14.8 2.4 27.1 .7 39.3-8.3 3.4-7.2 7.9-13.7 13.7-19.4l54-5.2c107.2-106.3 208.3-297.5 217.6-448.4 .7-10.8 2.8-46.5-2.1-55l-4.5-3.5c-2.7 .9-4.3 .5-6.7 2.5l-53.1 76-223.5 322-22.5 73c-4.8 12.4-14.6 22.8-21.5 34z" fill="none" stroke="url(#grad-6)" stroke-width="32"/></g></g>
+<g><title>Rounded Rectangle 1</title><path d="m417.5 592.2c-14.1 7.7-17.5 26.9-37 34.6-10.5 4.2-20 3.2-31 3.6-13.6 .5-27.2 3.2-40 7.7-82.2 28.7-135.9 123.2-127.7 208.4 4 41.3 22.8 82.4 59.7 104.3 20.8 12.3 45.9 17.3 70 14.3 79.3-9.6 137.9-82.1 154.3-156.6 4.7-21.5 5.6-44.1 3-66-2.1-17.3-5.9-33.4-3.7-51 1.6-13.2 5.9-25.9 11.2-38l7.5-16-1-8c-5.3-6.2-52.9-35.7-60.3-37.2l-5-.1zm-80.5 125.3c91 0 70.2 139.5-16.5 150.1-93.4 0-69-141 16.5-150.1z" fill="url(#grad-10)" fill-rule="evenodd"/>
+<g clip-path="url(#clip-9)"><path d="m417.5 592.2c-14.1 7.7-17.5 26.9-37 34.6-10.5 4.2-20 3.2-31 3.6-13.6 .5-27.2 3.2-40 7.7-82.2 28.7-135.9 123.2-127.7 208.4 4 41.3 22.8 82.4 59.7 104.3 20.8 12.3 45.9 17.3 70 14.3 79.3-9.6 137.9-82.1 154.3-156.6 4.7-21.5 5.6-44.1 3-66-2.1-17.3-5.9-33.4-3.7-51 1.6-13.2 5.9-25.9 11.2-38l7.5-16-1-8c-5.3-6.2-52.9-35.7-60.3-37.2l-5-.1zm-80.5 125.3c91 0 70.2 139.5-16.5 150.1-93.4 0-69-141 16.5-150.1z" fill="none" stroke="#0a38a0" stroke-width="32"/></g></g></g>
 </svg>

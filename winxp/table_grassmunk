@@ -27,7 +27,7 @@ function iconames(dirar,iconarr,lnarr,	i,pwdi,lnfil){ #Get all names of .png ico
 		fs=FS
 		FS="/"
 		while((getline<pwdi)>0){
-			if($3~/(f|l)/&&$2~/\.(pn|sv)g$/)(all_iconar[$2])
+			if($3~/(f|l)/&&$2~/\.(pn|sv)g$/){all_iconar[$2];existfull[i"/"$2]=1}
 			if($3~"f"&&$2~/\.png$/){gsub(/\.[^.]*$/,"",$2);iconarr[$2];dirnam=i"/"$2;existar[dirnam]=dirnam}
 			if($3~"l"&&$2~/\.png$/){
 				#split("",lnarr)
@@ -43,6 +43,17 @@ function iconames(dirar,iconarr,lnarr,	i,pwdi,lnfil){ #Get all names of .png ico
 		}
 		FS=fs
 	}
+}
+
+function linkhref(size,target,	n,i,m,a,o,ctx,sz){ # "../../apps/24/foo" seen from places/24 >> "../apps/icons.html#24/foo"
+	n=split(fol_nam"/"size"/"target,a,"/")
+	for(i=1;i<=n;i++){
+		if(a[i]==""||a[i]=="."){continue}
+		if(a[i]==".."){m--;continue}
+		o[++m]=a[i]
+	}
+	ctx=o[1];sz=o[2]
+	return (ctx==fol_nam?"":"../"ctx"/"fileout)"#"sz"/"o[3]
 }
 
 function prepare(){ #Define html variables and get size folders.
@@ -114,12 +125,12 @@ h1, h2 {\n\
   font-weight: bold;\n\
 }\n\
 </style>\n\
-<title>SE98 Icons: "capital(fol_nam)"</title>\n\
-<!-- Part of the SE98 project -->\n\
+<title>Windows XP Icons: "capital(fol_nam)"</title>\n\
+<!-- Part of the Windows XP icon theme -->\n\
 </head>\n\
-<body><h1>SE98 Icons: "capital(fol_nam)"</h1>\n\
+<body><h1>Windows XP Icons: "capital(fol_nam)"</h1>\n\
 <br><br>\n\
-<center><p style=\"color:white\">Below is the list of all icons using in the <b>"capital(fol_nam)"</b> section. Each icon is identified by its name. Symlinks are belower, they have links to the originals on this page.</p></center>\n\
+<center><p style=\"color:white\">Below is the list of all icons used in the <b>"capital(fol_nam)"</b> section. Each icon is identified by its name. Symlinks are further down, with links to the originals.</p></center>\n\
 <br><br>"
 foot="</body></html>"
 
@@ -164,7 +175,7 @@ iconoext=gensub(/\.[^.]*$/,"",1,all_iconar_s[ic])
 iconline_md="|**" iconoext "**|"
 for(k in sizes_md_a){
 #iconline_md= iconline_md  (ic && existlnar[sizes_md_a[k]"/"ic] ? "<details><summary>":"") "!["sizes_md_a[k]"]("sizes_md_a[k]"/"ic"." (tolower(sizes_md_a[k])~"scal"?"sv":"pn")"g)"  (ic && existlnar[sizes_md_a[k]"/"ic] ? "</summary> *" lnarr[ic][sizes_md_a[k]] "*</details>" : "") "|"
-iconline_md= iconline_md "![""](" (all_iconar_s[ic] && existlnar[sizes_md_a[k]"/" iconoext] ?  sizes_md_a[k]"/"lnarr[iconoext][sizes_md_a[k]] ")<details><summary>*link:* </summary>*" lnarr[iconoext][sizes_md_a[k]] "*</details>" : sizes_md_a[k]"/"all_iconar_s[ic] ")") "|"
+iconline_md= iconline_md (!existfull[sizes_md_a[k]"/"all_iconar_s[ic]] && sizes_md_a[k]!~/scal/ ? " " : "![""](" (all_iconar_s[ic] && existlnar[sizes_md_a[k]"/" iconoext] ?  sizes_md_a[k]"/"lnarr[iconoext][sizes_md_a[k]] ")<details><summary>*link:* </summary>*" lnarr[iconoext][sizes_md_a[k]] "*</details>" : sizes_md_a[k]"/"all_iconar_s[ic] ")")) "|"
 }
 icontable_md=icontable_md (icontable_md?"\n":"") iconline_md
 #print iconline_md
@@ -195,7 +206,7 @@ for(ic in iconarr_s){
 iconline_md="|**" iconarr_s[ic] "**|" # начинаем строку
 
 for(k in sizes_brief_a){ # развиваем строку
-iconline_md= iconline_md "![""](" sizes_brief_a[k]"/"iconarr_s[ic] "." (tolower(sizes_brief_a[k])~"scal"?"sv":"pn") "g)|"
+iconline_md= iconline_md (existar[sizes_brief_a[k]"/"iconarr_s[ic]] || sizes_brief_a[k]~/scal/ ? "![""](" sizes_brief_a[k]"/"iconarr_s[ic] "." (tolower(sizes_brief_a[k])~"scal"?"sv":"pn") "g)" : " ") "|"
 }
 brieftable_md=brieftable_md (brieftable_md?"\n":"") iconline_md
 }
@@ -228,25 +239,20 @@ dirnam=k"/"iconarr_s[ic]
 print "\t</tr>" > fileout
 }
 
-for(icl in lnarr){
+asorti(lnarr,lnarr_s)
+for(icn in lnarr_s){
+icl=lnarr_s[icn]
 print "\t<tr>" > fileout
 for(k in dirar){
 dirlnam=k"/"icl
-	locallink=lnarr[icl][k];gsub(/\.[^.]*$/,"",locallink)
-	# надо сделать из ../../apps/24/system-users ../apps/icons.html#24/system-users
-	htmlpath=htmlname=fol_nam"/"fileout
-	gsub(/[^/]*$/,"",htmlpath)
-	gsub(/^.*\//,"",htmlname)
-	if(locallink~"../../"){
-		locallink=gensub("/","/"fileout"#",2,gensub("../","",2,locallink))
-	}else{
-		locallink="#"k"/"locallink
+	locallink="";lnname=""
+	if(isarray(lnarr[icl]) && (k in lnarr[icl])){
+		lnname=lnarr[icl][k];gsub(/\.[^.]*$/,"",lnname)
+		locallink=linkhref(k,lnname)
 	}
-	lnname=lnarr[icl][k];gsub(/\.[^.]*$/,"",lnname)
-	linktext="iconlink "href" "icl
-	linktext=icl "<br>" href
 	href="<a href=\""locallink"\"><i>"lnname"</i></a>"
-	imgtag=(isarray(lnarr[icl]) && existlnar[dirlnam]?"\t\t<td class=\"ln\">\n""\t\t\t<img src=\"./"k"/"icl".png\" alt=\""icl".png\">\n\t\t\t<br>"linktext"<br>\n""\n\t\t</td>":"\t\t<td class=\"empty\">\n"  "\n\t\t</td>")
+	linktext=icl "<br>" href
+	imgtag=(isarray(lnarr[icl]) && existlnar[dirlnam]?"\t\t<td class=\"ln\"><a name="dirlnam"></a>\n""\t\t\t<img src=\"./"k"/"icl".png\" alt=\""icl".png\">\n\t\t\t<br>"linktext"<br>\n""\n\t\t</td>":"\t\t<td class=\"empty\">\n"  "\n\t\t</td>")
 	#if(lnarr[icl][k]){
 		print imgtag > fileout
 	#}

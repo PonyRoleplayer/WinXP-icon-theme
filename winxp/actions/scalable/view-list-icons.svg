@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Icon View</title>
+<defs>
+<linearGradient id="grad-1" gradientUnits="userSpaceOnUse" x1="215.9" y1="467.4" x2="1004.3" y2="426"><stop offset="0" stop-color="#037ee2"/><stop offset="0.25" stop-color="#037ee3"/><stop offset="0.3125" stop-color="#007fe3"/><stop offset="0.3438" stop-color="#007fe3"/><stop offset="0.375" stop-color="#077fe3"/><stop offset="0.5" stop-color="#077fe4"/><stop offset="0.5312" stop-color="#0280e4"/><stop offset="0.7188" stop-color="#0280e5"/><stop offset="0.75" stop-color="#0081e5"/><stop offset="0.7812" stop-color="#0681e5"/><stop offset="1" stop-color="#0681e5"/></linearGradient>
+<linearGradient id="grad-2" gradientUnits="userSpaceOnUse" x1="537" y1="320.2" x2="833.5" y2="743.6"><stop offset="0" stop-color="#fff"/><stop offset="0.125" stop-color="#fcfdff"/><stop offset="0.3438" stop-color="#e8f4fe"/><stop offset="0.7812" stop-color="#b5dcfe"/><stop offset="0.9375" stop-color="#acd7fe"/><stop offset="1" stop-color="#aad7fe"/></linearGradient>
+<clipPath id="clip-3"><path d="m197 573h121v121h-121v-121z" clip-rule="evenodd"/></clipPath>
+</defs>
+<g><title>Rounded Rectangle 1</title><path d="m79 109h860c27.6 0 50 22.4 50 50v747h-960v-747c0-27.6 22.4-50 50-50z" fill="#0268cc"/></g>
+<g><title>Rectangle 1 copy</title><path d="m69 189h876v632h-876v-632z" fill="url(#grad-1)"/></g>
+<g><title>Rectangle 1</title><path d="m69 232h876v632h-876v-632z" fill="url(#grad-2)"/></g>
+<g><title>Group 1</title><g><title>Purple</title><path d="m197 322h121v121h-121v-121z" fill="#999acd"/></g>
+<g><title>Purple text</title><path d="m197 484h121v39h-121v-39z" fill="#b4b4b5"/></g>
+<g><title>Blue</title><path d="m449 322h121v121h-121v-121z" fill="#037ee2"/></g>
+<g><title>Blue Text</title><path d="m449 484h121v39h-121v-39z" fill="#afafaf"/></g>
+<g><title>Green</title><path d="m701 322h121v121h-121v-121z" fill="#009a00"/></g>
+<g><title>Green Text</title><path d="m701 484h121v39h-121v-39z" fill="#a6a9b7"/></g></g>
+<g><title>Group 1 copy</title><g><title>Orange</title><path d="m197 573h121v121h-121v-121z" fill="#f18166"/>
+<g clip-path="url(#clip-3)"><path d="m197 573h121v121h-121v-121z" fill="none" stroke="#fa7145" stroke-width="74.9"/></g></g>
+<g><title>Orange text</title><path d="m197 735h121v39h-121v-39z" fill="#969699"/></g>
+<g><title>Dark Blue</title><path d="m449 573h121v121h-121v-121z" fill="#093fa2"/></g>
+<g><title>Dark Blue Text</title><path d="m449 735h121v39h-121v-39z" fill="#969699"/></g>
+<g><title>Mustard</title><path d="m701 573h121v121h-121v-121z" fill="#cc9a03"/></g>
+<g><title>Mustard Text</title><path d="m701 735h121v39h-121v-39z" fill="#969699"/></g></g>
+</svg>

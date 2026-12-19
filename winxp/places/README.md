@@ -8,8 +8,8 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**folder-bookmarks**|![](64/folder-bookmarks.png)|![](48/folder-bookmarks.png)|![](32/folder-bookmarks.png)|![](24/folder-bookmarks.png)|![](22/folder-bookmarks.png)|![](16/folder-bookmarks.png)|
 |**folder-desktop**|![](64/folder-desktop.png)|![](48/folder-desktop.png)|![](32/folder-desktop.png)|![](24/folder-desktop.png)|![](22/folder-desktop.png)|![](16/folder-desktop.png)|
 |**folder-documents**|![](64/folder-documents.png)|![](48/folder-documents.png)|![](32/folder-documents.png)|![](24/folder-documents.png)|![](22/folder-documents.png)|![](16/folder-documents.png)|
-|**folder-documents-open**|![](64/folder-documents-open.png)|![](48/folder-documents-open.png)|![](32/folder-documents-open.png)|![](24/folder-documents-open.png)|![](22/folder-documents-open.png)|![](16/folder-documents-open.png)|
-|**folder-download-open**|![](64/folder-download-open.png)|![](48/folder-download-open.png)|![](32/folder-download-open.png)|![](24/folder-download-open.png)|![](22/folder-download-open.png)|![](16/folder-download-open.png)|
+|**folder-documents-open**|![](64/folder-documents-open.png)|![](48/folder-documents-open.png)|![](32/folder-documents-open.png)| | | |
+|**folder-download-open**|![](64/folder-download-open.png)|![](48/folder-download-open.png)|![](32/folder-download-open.png)| | | |
 |**folder-downloads**|![](64/folder-downloads.png)|![](48/folder-downloads.png)|![](32/folder-downloads.png)|![](24/folder-downloads.png)|![](22/folder-downloads.png)|![](16/folder-downloads.png)|
 |**folder-dropbox**|![](64/folder-dropbox.png)|![](48/folder-dropbox.png)|![](32/folder-dropbox.png)|![](24/folder-dropbox.png)|![](22/folder-dropbox.png)|![](16/folder-dropbox.png)|
 |**folder-games**|![](64/folder-games.png)|![](48/folder-games.png)|![](32/folder-games.png)|![](24/folder-games.png)|![](22/folder-games.png)|![](16/folder-games.png)|
@@ -18,7 +18,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**folder-important**|![](64/folder-important.png)|![](48/folder-important.png)|![](32/folder-important.png)|![](24/folder-important.png)|![](22/folder-important.png)|![](16/folder-important.png)|
 |**folder-locked**|![](64/folder-locked.png)|![](48/folder-locked.png)|![](32/folder-locked.png)|![](24/folder-locked.png)|![](22/folder-locked.png)|![](16/folder-locked.png)|
 |**folder-music**|![](64/folder-music.png)|![](48/folder-music.png)|![](32/folder-music.png)|![](24/folder-music.png)|![](22/folder-music.png)|![](16/folder-music.png)|
-|**folder-music-open**|![](64/folder-music-open.png)|![](48/folder-music-open.png)|![](32/folder-music-open.png)|![](24/folder-music-open.png)|![](22/folder-music-open.png)|![](16/folder-music-open.png)|
+|**folder-music-open**|![](64/folder-music-open.png)|![](48/folder-music-open.png)|![](32/folder-music-open.png)| | | |
 |**folder-open**|![](64/folder-open.png)|![](48/folder-open.png)|![](32/folder-open.png)|![](24/folder-open.png)|![](22/folder-open.png)|![](16/folder-open.png)|
 |**folder-pictures-open**|![](64/folder-pictures-open.png)|![](48/folder-pictures-open.png)|![](32/folder-pictures-open.png)|![](24/folder-pictures-open.png)|![](22/folder-pictures-open.png)|![](16/folder-pictures-open.png)|
 |**folder-publicshare**|![](64/folder-publicshare.png)|![](48/folder-publicshare.png)|![](32/folder-publicshare.png)|![](24/folder-publicshare.png)|![](22/folder-publicshare.png)|![](16/folder-publicshare.png)|
@@ -61,7 +61,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**start-here**|![](64/start-here.png)|![](48/start-here.png)|![](32/start-here.png)|![](24/start-here.png)|![](22/start-here.png)|![](16/start-here.png)|
 |**stock_sent-mail**|![](64/stock_sent-mail.png)|![](48/stock_sent-mail.png)|![](32/stock_sent-mail.png)|![](24/stock_sent-mail.png)|![](22/stock_sent-mail.png)|![](16/stock_sent-mail.png)|
 |**tag**|![](64/tag.png)|![](48/tag.png)|![](32/tag.png)|![](24/tag.png)|![](22/tag.png)|![](16/tag.png)|
-|**user-desktop**|![](64/user-desktop.png)|![](48/user-desktop.png)|![](32/user-desktop.png)|![](24/user-desktop.png)|![](22/user-desktop.png)|![](16/user-desktop.png)|
+|**user-desktop**| | | | | |![](16/user-desktop.png)|
 |**user-home_win2k**|![](64/user-home_win2k.png)|![](48/user-home_win2k.png)|![](32/user-home_win2k.png)|![](24/user-home_win2k.png)|![](22/user-home_win2k.png)|![](16/user-home_win2k.png)|
 |**user-home_win98**|![](64/user-home_win98.png)|![](48/user-home_win98.png)|![](32/user-home_win98.png)|![](24/user-home_win98.png)|![](22/user-home_win98.png)|![](16/user-home_win98.png)|
 |**user-trash**|![](64/user-trash.png)|![](48/user-trash.png)|![](32/user-trash.png)|![](24/user-trash.png)|![](22/user-trash.png)|![](16/user-trash.png)|

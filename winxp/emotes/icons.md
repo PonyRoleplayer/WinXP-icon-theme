@@ -28,22 +28,22 @@ Total **68** icons in **emotes** context.
 |**face-monkey**|![](32/face-monkey.png)|![](16/face-monkey.png)|
 |**face-plain-symbolic**|![](32/face-plain.png)<details><summary>*link:* </summary>*face-plain.png*</details>|![](16/face-plain.png)<details><summary>*link:* </summary>*face-plain.png*</details>|
 |**face-plain**|![](32/face-plain.png)|![](16/face-plain.png)|
-|**face-raspberry-squint-symbolic**|![](32/face-raspberry-squint-symbolic.png)|![](16/face-raspberry-squint.png)<details><summary>*link:* </summary>*face-raspberry-squint.png*</details>|
+|**face-raspberry-squint-symbolic**|![](32/face-raspberry-squint.png)<details><summary>*link:* </summary>*face-raspberry-squint.png*</details>|![](16/face-raspberry-squint.png)<details><summary>*link:* </summary>*face-raspberry-squint.png*</details>|
 |**face-raspberry-squint**|![](32/face-raspberry-squint.png)|![](16/face-raspberry-squint.png)|
 |**face-raspberry-symbolic**|![](32/face-raspberry.png)<details><summary>*link:* </summary>*face-raspberry.png*</details>|![](16/face-raspberry.png)<details><summary>*link:* </summary>*face-raspberry.png*</details>|
-|**face-raspberry-wink-symbolic**|![](32/face-raspberry-wink-symbolic.png)|![](16/face-raspberry-wink.png)<details><summary>*link:* </summary>*face-raspberry-wink.png*</details>|
-|**face-raspberry-wink**|![](32/face-raspberry-wink.png)|![](16/face-raspberry.png)<details><summary>*link:* </summary>*face-raspberry.png*</details>|
+|**face-raspberry-wink-symbolic**|![](32/face-raspberry.png)<details><summary>*link:* </summary>*face-raspberry.png*</details>|![](16/face-raspberry-wink.png)<details><summary>*link:* </summary>*face-raspberry-wink.png*</details>|
+|**face-raspberry-wink**|![](32/face-raspberry.png)<details><summary>*link:* </summary>*face-raspberry.png*</details>|![](16/face-raspberry.png)<details><summary>*link:* </summary>*face-raspberry.png*</details>|
 |**face-raspberry**|![](32/face-raspberry.png)|![](16/face-raspberry.png)|
 |**face-sad-symbolic**|![](32/face-sad.png)<details><summary>*link:* </summary>*face-sad.png*</details>|![](16/face-sad.png)<details><summary>*link:* </summary>*face-sad.png*</details>|
 |**face-sad**|![](32/face-sad.png)|![](16/face-sad.png)|
 |**face-sick-symbolic**|![](32/face-sick.png)<details><summary>*link:* </summary>*face-sick.png*</details>|![](16/face-sick.png)<details><summary>*link:* </summary>*face-sick.png*</details>|
 |**face-sick**|![](32/face-sick.png)|![](16/face-sick.png)|
-|**face-smile-big-squint-symbolic**|![](32/face-smile-big-squint-symbolic.png)|![](16/face-smile-big-squint.png)<details><summary>*link:* </summary>*face-smile-big-squint.png*</details>|
-|**face-smile-big-squint**|![](32/face-smile-big-squint.png)|![](16/face-smile-big.png)<details><summary>*link:* </summary>*face-smile-big.png*</details>|
+|**face-smile-big-squint-symbolic**|![](32/face-smile-big.png)<details><summary>*link:* </summary>*face-smile-big.png*</details>|![](16/face-smile-big-squint.png)<details><summary>*link:* </summary>*face-smile-big-squint.png*</details>|
+|**face-smile-big-squint**|![](32/face-smile-big.png)<details><summary>*link:* </summary>*face-smile-big.png*</details>|![](16/face-smile-big.png)<details><summary>*link:* </summary>*face-smile-big.png*</details>|
 |**face-smile-big-symbolic**|![](32/face-smile-big.png)<details><summary>*link:* </summary>*face-smile-big.png*</details>|![](16/face-smile-big.png)<details><summary>*link:* </summary>*face-smile-big.png*</details>|
 |**face-smile-big**|![](32/face-smile-big.png)|![](16/face-smile-big.png)|
-|**face-smile-crying-symbolic**|![](32/face-smile-crying-symbolic.png)|![](16/face-smile-crying.png)<details><summary>*link:* </summary>*face-smile-crying.png*</details>|
-|**face-smile-crying**|![](32/face-smile-crying.png)|![](16/face-laugh.png)<details><summary>*link:* </summary>*face-laugh.png*</details>|
+|**face-smile-crying-symbolic**|![](32/face-laugh.png)<details><summary>*link:* </summary>*face-laugh.png*</details>|![](16/face-smile-crying.png)<details><summary>*link:* </summary>*face-smile-crying.png*</details>|
+|**face-smile-crying**|![](32/face-laugh.png)<details><summary>*link:* </summary>*face-laugh.png*</details>|![](16/face-laugh.png)<details><summary>*link:* </summary>*face-laugh.png*</details>|
 |**face-smile-symbolic**|![](32/face-smile.png)<details><summary>*link:* </summary>*face-smile.png*</details>|![](16/face-smile.png)<details><summary>*link:* </summary>*face-smile.png*</details>|
 |**face-smile**|![](32/face-smile.png)|![](16/face-smile.png)|
 |**face-smirk-symbolic**|![](32/face-smirk.png)<details><summary>*link:* </summary>*face-smirk.png*</details>|![](16/face-smirk.png)<details><summary>*link:* </summary>*face-smirk.png*</details>|

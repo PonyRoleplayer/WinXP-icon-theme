@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Certificate</title>
+<defs>
+<linearGradient id="grad-1" gradientUnits="userSpaceOnUse" x1="769.4" y1="837.4" x2="179.5" y2="226.6"><stop offset="0" stop-color="#abcae2"/><stop offset="0.125" stop-color="#aecce4"/><stop offset="0.2812" stop-color="#bcd4e7"/><stop offset="0.7188" stop-color="#eff5f9"/><stop offset="0.8438" stop-color="#fafbfd"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="grad-2" gradientUnits="userSpaceOnUse" x1="586.2" y1="770" x2="437.8" y2="127"><stop offset="0" stop-color="#5c5c90"/><stop offset="0.125" stop-color="#5d6094"/><stop offset="0.2812" stop-color="#646ba0"/><stop offset="0.7188" stop-color="#7c9cd3"/><stop offset="0.875" stop-color="#82a8df"/><stop offset="1" stop-color="#84abe2"/></linearGradient>
+<clipPath id="clip-3"><path d="m70 127h884v643h-884v-643z" clip-rule="evenodd"/></clipPath>
+<linearGradient id="grad-4" gradientUnits="userSpaceOnUse" x1="641.2" y1="190.4" x2="735.8" y2="787.6"><stop offset="0" stop-color="#2fb414"/><stop offset="0.09375" stop-color="#31b516"/><stop offset="0.1562" stop-color="#34b719"/><stop offset="0.3438" stop-color="#4bc029"/><stop offset="0.5938" stop-color="#6dd042"/><stop offset="0.7812" stop-color="#7fdb51"/><stop offset="0.9375" stop-color="#86e057"/><stop offset="1" stop-color="#88e158"/></linearGradient>
+<linearGradient id="grad-5" gradientUnits="userSpaceOnUse" x1="670.8" y1="694.6" x2="298.3" y2="308.9"><stop offset="0" stop-color="#abcae2"/><stop offset="0.125" stop-color="#aecce4"/><stop offset="0.2812" stop-color="#bcd4e7"/><stop offset="0.7188" stop-color="#eff5f9"/><stop offset="0.8438" stop-color="#fafbfd"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="grad-6" gradientUnits="userSpaceOnUse" x1="535.7" y1="402.7" x2="459.5" y2="323.9"><stop offset="0" stop-color="#92c7fe"/><stop offset="1" stop-color="#92c7fe"/></linearGradient>
+<clipPath id="clip-9"><path d="m807.5 586.4c-16.3 2.7-30.8 8.6-43 20l-10 10.2-12 6.6c-8.3 5.6-11.7 13.2-17 21.1l-5 6.5-19.8 81.7-44.7 188c-.1 11.1 6.4 22.9 14.5 30.2 6 5.4 12.8 8.7 21 8.7 13.6 0 78-24.6 95-30.7 7.4-2.7 17-8 25-7.2 8 .7 30.7 23.3 38 29.5l24.7 21.5c21.3 19.5 45.4 42.2 75.6 23 6.8-4.4 15.7-12.6 17.2-21 3-17.5-16.6-80.3-21.9-101l-47.9-186c-3.1-13 .5-26.6 14.3-31.3l5-1.3-1-4.4c-1.6-10.4-1.7-18.8-7.7-28-8-12.2-26.5-20.9-40.3-24.6l-13-2-10-4.7c-12.1-4.7-24.1-5.6-37-4.8z" clip-rule="evenodd"/></clipPath>
+</defs>
+<g><title>Cert</title><g><title>Rectangle 1</title><path d="m70 127h884v643h-884v-643z" fill="url(#grad-1)"/>
+<g clip-path="url(#clip-3)"><path d="m70 127h884v643h-884v-643z" fill="none" stroke="url(#grad-2)" stroke-width="42.1"/></g></g>
+<g><title>Rectangle 1 copy</title><path d="m126.5 180l-.5 537.5 770.5 .5 .5-537.5-770.5-.5z" fill="url(#grad-4)"/></g>
+<g><title>Rectangle 2</title><path d="m249.5 246.3c-3.1 35-24.1 58.7-60 61.8l-.2 280.4c35.4 4.1 58.2 26.7 59.8 63l522.4 .2c3.4-36.4 26.1-59.3 63-61.3v-282.9c-35.9-2.1-59.4-25.1-62.1-61l-522.9-.2z" fill="url(#grad-5)"/></g>
+<g><title>Rectangle 1 copy 7</title><path d="m278 429.5l.5 20.6h466l.5-20.6h-467zm.2 48l.3 20.8h466l.3-20.8h-466.6zm.3 48.2l-.3 20.8h466.6l-.3-20.8h-466zm0 48.2l-.5 20.6h467l-.5-20.6h-466z" fill="#92c7fe" fill-rule="evenodd"/></g>
+<g><title>Rounded Rectangle 1</title><path d="m389.5 311h244c22.9 0 41.5 18.6 41.5 41.5 0 22.9-18.6 41.5-41.5 41.5h-244c-22.9 0-41.5-18.6-41.5-41.5 0-22.9 18.6-41.5 41.5-41.5z" fill="url(#grad-6)"/></g></g>
+<g><title>Group 1</title><g><title>Layer 3</title><g clip-path="url(#clip-9)">
+<path d="m809.5 923.2c11.8 3.8 20 14.2 29.5 22.3 15.1 12.8 54 49.8 69 56 11.2 4.6 27.8 4 38.5-1.4 8.8-4.4 20.5-13.2 22.4-23.6 1.6-8.7-.4-18.8-2-27l-55-215c-3.7-11.5-15.7-50.6-13.8-61 1.9-10.2 11.8-14.5 20.4-16.5-3.1-30.9-6-42.4-36-55.1-6.8-2.9-12.5-7-20-7.8-7.7-.8-9.3-2.5-16-5-12.4-4.5-26.3-6.3-40-5-13.9 1.3-29.6 8.2-40.5 17.4l-12.5 12.5-10 5.1c-10 5.9-13.4 14.5-19.6 23.4l-5.8 7-36.2 153-26.8 110v18c1.9 10.2 12.5 24.2 22.4 28.4 5.9 2.4 13.4 2.6 20 2l112-37.7zm7-274.2l18.3 6.5c.1 9.4-3.9 18.6-2.8 29l40.1 157c5 15.8 13.1 41.6 14.3 57-10-9.1-55.6-51.6-64.9-53.4-12.6-2.3-73.8 30.1-91 35.7l-1.2-1.3 8.6-33c10.9-44 21.1-88.1 32-132l8.2-35c2.9-6.8 11.6-9.7 16.9-14l12.5-12.4 9-4.1z" fill="#ff3301" fill-rule="evenodd"/>
+<path d="m727.5 882l6 .9 83-35.9 10 3.1 52.5 45.4 5.5 5.4 4-.1c0-15.5-9.4-45.6-14.4-61.3l-40-156c-1.5-10.9 3.8-19.6 2.7-30-7-2.4-16.4-8-24.3-6.4-2.9 .7-35.4 28-36.4 30.4l-23.2 97c-5.8 23.3-11.3 46.7-17 70-3.1 12.4-7.4 24.9-8.4 37.5z" fill="#ff784b"/>
+</g></g>
+<g><title>Ellipse 2</title><path d="m816.5 385c92 0 166.5 74.5 166.5 166.5 0 92-74.5 166.5-166.5 166.5-92 0-166.5-74.5-166.5-166.5 0-92 74.5-166.5 166.5-166.5z" fill="#ff3301"/></g>
+<g><title>Ellipse 2 copy</title><path d="m816.5 454c53.8 0 97.5 43.7 97.5 97.5 0 53.8-43.7 97.5-97.5 97.5-53.8 0-97.5-43.7-97.5-97.5 0-53.8 43.7-97.5 97.5-97.5z" fill="#ffd971"/></g>
+<g><title>Ellipse 2 copy 2</title><path d="m816.5 504c26.2 0 47.5 21.3 47.5 47.5 0 26.2-21.3 47.5-47.5 47.5-26.2 0-47.5-21.3-47.5-47.5 0-26.2 21.3-47.5 47.5-47.5z" fill="#ffef89"/></g></g>
+</svg>

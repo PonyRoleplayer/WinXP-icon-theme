@@ -16,7 +16,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**aptdaemon-download**|![](64/aptdaemon-download.png)|![](48/aptdaemon-download.png)|![](32/aptdaemon-download.png)|![](24/aptdaemon-download.png)|![](22/aptdaemon-download.png)|![](16/aptdaemon-download.png)|
 |**aptdaemon-resolve**|![](64/aptdaemon-resolve.png)|![](48/aptdaemon-resolve.png)|![](32/aptdaemon-resolve.png)|![](24/aptdaemon-resolve.png)|![](22/aptdaemon-resolve.png)|![](16/aptdaemon-resolve.png)|
 |**aptdaemon-setup**|![](64/aptdaemon-setup.png)|![](48/aptdaemon-setup.png)|![](32/aptdaemon-setup.png)|![](24/aptdaemon-setup.png)|![](22/aptdaemon-setup.png)|![](16/aptdaemon-setup.png)|
-|**aptdaemon-update-cache**|![](64/aptdaemon-update-cache.png)|![](48/aptdaemon-update-cache.png)|![](32/aptdaemon-update-cache.png)|![](24/aptdaemon-update-cache.png)|![](22/aptdaemon-update-cache.png)|![](16/aptdaemon-update-cache.png)|
+|**aptdaemon-update-cache**|![](64/aptdaemon-update-cache.png)|![](48/aptdaemon-update-cache.png)| | | | |
 |**aptdaemon-wait**|![](64/aptdaemon-wait.png)|![](48/aptdaemon-wait.png)|![](32/aptdaemon-wait.png)|![](24/aptdaemon-wait.png)|![](22/aptdaemon-wait.png)|![](16/aptdaemon-wait.png)|
 |**aptdaemon-working**|![](64/aptdaemon-working.png)|![](48/aptdaemon-working.png)|![](32/aptdaemon-working.png)|![](24/aptdaemon-working.png)|![](22/aptdaemon-working.png)|![](16/aptdaemon-working.png)|
 |**audio-volume-high**|![](64/audio-volume-high.png)|![](48/audio-volume-high.png)|![](32/audio-volume-high.png)|![](24/audio-volume-high.png)|![](22/audio-volume-high.png)|![](16/audio-volume-high.png)|
@@ -24,6 +24,28 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**audio-volume-medium**|![](64/audio-volume-medium.png)|![](48/audio-volume-medium.png)|![](32/audio-volume-medium.png)|![](24/audio-volume-medium.png)|![](22/audio-volume-medium.png)|![](16/audio-volume-medium.png)|
 |**audio-volume-muted**|![](64/audio-volume-muted.png)|![](48/audio-volume-muted.png)|![](32/audio-volume-muted.png)|![](24/audio-volume-muted.png)|![](22/audio-volume-muted.png)|![](16/audio-volume-muted.png)|
 |**avatar-default**|![](64/avatar-default.png)|![](48/avatar-default.png)|![](32/avatar-default.png)|![](24/avatar-default.png)|![](22/avatar-default.png)|![](16/avatar-default.png)|
+|**battery-level-0**|![](64/battery-level-0.png)|![](48/battery-level-0.png)|![](32/battery-level-0.png)|![](24/battery-level-0.png)|![](22/battery-level-0.png)|![](16/battery-level-0.png)|
+|**battery-level-0-charging**|![](64/battery-level-0-charging.png)|![](48/battery-level-0-charging.png)|![](32/battery-level-0-charging.png)|![](24/battery-level-0-charging.png)|![](22/battery-level-0-charging.png)|![](16/battery-level-0-charging.png)|
+|**battery-level-10**|![](64/battery-level-10.png)|![](48/battery-level-10.png)|![](32/battery-level-10.png)|![](24/battery-level-10.png)|![](22/battery-level-10.png)|![](16/battery-level-10.png)|
+|**battery-level-10-charging**|![](64/battery-level-10-charging.png)|![](48/battery-level-10-charging.png)|![](32/battery-level-10-charging.png)|![](24/battery-level-10-charging.png)|![](22/battery-level-10-charging.png)|![](16/battery-level-10-charging.png)|
+|**battery-level-100**|![](64/battery-level-100.png)|![](48/battery-level-100.png)|![](32/battery-level-100.png)|![](24/battery-level-100.png)|![](22/battery-level-100.png)|![](16/battery-level-100.png)|
+|**battery-level-100-charging**|![](64/battery-level-100-charging.png)|![](48/battery-level-100-charging.png)|![](32/battery-level-100-charging.png)|![](24/battery-level-100-charging.png)|![](22/battery-level-100-charging.png)|![](16/battery-level-100-charging.png)|
+|**battery-level-20**|![](64/battery-level-20.png)|![](48/battery-level-20.png)|![](32/battery-level-20.png)|![](24/battery-level-20.png)|![](22/battery-level-20.png)|![](16/battery-level-20.png)|
+|**battery-level-20-charging**|![](64/battery-level-20-charging.png)|![](48/battery-level-20-charging.png)|![](32/battery-level-20-charging.png)|![](24/battery-level-20-charging.png)|![](22/battery-level-20-charging.png)|![](16/battery-level-20-charging.png)|
+|**battery-level-30**|![](64/battery-level-30.png)|![](48/battery-level-30.png)|![](32/battery-level-30.png)|![](24/battery-level-30.png)|![](22/battery-level-30.png)|![](16/battery-level-30.png)|
+|**battery-level-30-charging**|![](64/battery-level-30-charging.png)|![](48/battery-level-30-charging.png)|![](32/battery-level-30-charging.png)|![](24/battery-level-30-charging.png)|![](22/battery-level-30-charging.png)|![](16/battery-level-30-charging.png)|
+|**battery-level-40**|![](64/battery-level-40.png)|![](48/battery-level-40.png)|![](32/battery-level-40.png)|![](24/battery-level-40.png)|![](22/battery-level-40.png)|![](16/battery-level-40.png)|
+|**battery-level-40-charging**|![](64/battery-level-40-charging.png)|![](48/battery-level-40-charging.png)|![](32/battery-level-40-charging.png)|![](24/battery-level-40-charging.png)|![](22/battery-level-40-charging.png)|![](16/battery-level-40-charging.png)|
+|**battery-level-50**|![](64/battery-level-50.png)|![](48/battery-level-50.png)|![](32/battery-level-50.png)|![](24/battery-level-50.png)|![](22/battery-level-50.png)|![](16/battery-level-50.png)|
+|**battery-level-50-charging**|![](64/battery-level-50-charging.png)|![](48/battery-level-50-charging.png)|![](32/battery-level-50-charging.png)|![](24/battery-level-50-charging.png)|![](22/battery-level-50-charging.png)|![](16/battery-level-50-charging.png)|
+|**battery-level-60**|![](64/battery-level-60.png)|![](48/battery-level-60.png)|![](32/battery-level-60.png)|![](24/battery-level-60.png)|![](22/battery-level-60.png)|![](16/battery-level-60.png)|
+|**battery-level-60-charging**|![](64/battery-level-60-charging.png)|![](48/battery-level-60-charging.png)|![](32/battery-level-60-charging.png)|![](24/battery-level-60-charging.png)|![](22/battery-level-60-charging.png)|![](16/battery-level-60-charging.png)|
+|**battery-level-70**|![](64/battery-level-70.png)|![](48/battery-level-70.png)|![](32/battery-level-70.png)|![](24/battery-level-70.png)|![](22/battery-level-70.png)|![](16/battery-level-70.png)|
+|**battery-level-70-charging**|![](64/battery-level-70-charging.png)|![](48/battery-level-70-charging.png)|![](32/battery-level-70-charging.png)|![](24/battery-level-70-charging.png)|![](22/battery-level-70-charging.png)|![](16/battery-level-70-charging.png)|
+|**battery-level-80**|![](64/battery-level-80.png)|![](48/battery-level-80.png)|![](32/battery-level-80.png)|![](24/battery-level-80.png)|![](22/battery-level-80.png)|![](16/battery-level-80.png)|
+|**battery-level-80-charging**|![](64/battery-level-80-charging.png)|![](48/battery-level-80-charging.png)|![](32/battery-level-80-charging.png)|![](24/battery-level-80-charging.png)|![](22/battery-level-80-charging.png)|![](16/battery-level-80-charging.png)|
+|**battery-level-90**|![](64/battery-level-90.png)|![](48/battery-level-90.png)|![](32/battery-level-90.png)|![](24/battery-level-90.png)|![](22/battery-level-90.png)|![](16/battery-level-90.png)|
+|**battery-level-90-charging**|![](64/battery-level-90-charging.png)|![](48/battery-level-90-charging.png)|![](32/battery-level-90-charging.png)|![](24/battery-level-90-charging.png)|![](22/battery-level-90-charging.png)|![](16/battery-level-90-charging.png)|
 |**blueman-down-active**|![](64/blueman-down-active.png)|![](48/blueman-down-active.png)|![](32/blueman-down-active.png)|![](24/blueman-down-active.png)|![](22/blueman-down-active.png)|![](16/blueman-down-active.png)|
 |**blueman-down-inactive**|![](64/blueman-down-inactive.png)|![](48/blueman-down-inactive.png)|![](32/blueman-down-inactive.png)|![](24/blueman-down-inactive.png)|![](22/blueman-down-inactive.png)|![](16/blueman-down-inactive.png)|
 |**blueman-up-active**|![](64/blueman-up-active.png)|![](48/blueman-up-active.png)|![](32/blueman-up-active.png)|![](24/blueman-up-active.png)|![](22/blueman-up-active.png)|![](16/blueman-up-active.png)|
@@ -35,8 +57,8 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**caffeine-cup-empty**|![](64/caffeine-cup-empty.png)|![](48/caffeine-cup-empty.png)|![](32/caffeine-cup-empty.png)|![](24/caffeine-cup-empty.png)|![](22/caffeine-cup-empty.png)|![](16/caffeine-cup-empty.png)|
 |**caffeine-cup-full**|![](64/caffeine-cup-full.png)|![](48/caffeine-cup-full.png)|![](32/caffeine-cup-full.png)|![](24/caffeine-cup-full.png)|![](22/caffeine-cup-full.png)|![](16/caffeine-cup-full.png)|
 |**computer-fail**|![](64/computer-fail.png)|![](48/computer-fail.png)|![](32/computer-fail.png)|![](24/computer-fail.png)|![](22/computer-fail.png)|![](16/computer-fail.png)|
-|**connect_established**|![](64/connect_established.png)|![](48/connect_established.png)|![](32/connect_established.png)|![](24/connect_established.png)|![](22/connect_established.png)|![](16/connect_established.png)|
-|**connect_no**|![](64/connect_no.png)|![](48/connect_no.png)|![](32/connect_no.png)|![](24/connect_no.png)|![](22/connect_no.png)|![](16/connect_no.png)|
+|**connect_established**| | |![](32/connect_established.png)|![](24/connect_established.png)|![](22/connect_established.png)|![](16/connect_established.png)|
+|**connect_no**| | |![](32/connect_no.png)|![](24/connect_no.png)|![](22/connect_no.png)|![](16/connect_no.png)|
 |**content-loading**|![](64/content-loading.png)|![](48/content-loading.png)|![](32/content-loading.png)|![](24/content-loading.png)|![](22/content-loading.png)|![](16/content-loading.png)|
 |**covergloobus-panel**|![](64/covergloobus-panel.png)|![](48/covergloobus-panel.png)|![](32/covergloobus-panel.png)|![](24/covergloobus-panel.png)|![](22/covergloobus-panel.png)|![](16/covergloobus-panel.png)|
 |**critical-notif-symbolic**|![](64/critical-notif-symbolic.png)|![](48/critical-notif-symbolic.png)|![](32/critical-notif-symbolic.png)|![](24/critical-notif-symbolic.png)|![](22/critical-notif-symbolic.png)|![](16/critical-notif-symbolic.png)|
@@ -57,34 +79,22 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**empathy-available**|![](64/empathy-available.png)|![](48/empathy-available.png)|![](32/empathy-available.png)|![](24/empathy-available.png)|![](22/empathy-available.png)|![](16/empathy-available.png)|
 |**empathy-away**|![](64/empathy-away.png)|![](48/empathy-away.png)|![](32/empathy-away.png)|![](24/empathy-away.png)|![](22/empathy-away.png)|![](16/empathy-away.png)|
 |**empathy-busy**|![](64/empathy-busy.png)|![](48/empathy-busy.png)|![](32/empathy-busy.png)|![](24/empathy-busy.png)|![](22/empathy-busy.png)|![](16/empathy-busy.png)|
-|**empathy-extended-away**|![](64/empathy-extended-away.png)|![](48/empathy-extended-away.png)|![](32/empathy-extended-away.png)|![](24/empathy-extended-away.png)|![](22/empathy-extended-away.png)|![](16/empathy-extended-away.png)|
+|**empathy-extended-away**|![](64/empathy-extended-away.png)|![](48/empathy-extended-away.png)|![](32/empathy-extended-away.png)|![](24/empathy-extended-away.png)|![](22/empathy-extended-away.png)| |
 |**empathy-invisible**|![](64/empathy-invisible.png)|![](48/empathy-invisible.png)|![](32/empathy-invisible.png)|![](24/empathy-invisible.png)|![](22/empathy-invisible.png)|![](16/empathy-invisible.png)|
 |**empathy-offline**|![](64/empathy-offline.png)|![](48/empathy-offline.png)|![](32/empathy-offline.png)|![](24/empathy-offline.png)|![](22/empathy-offline.png)|![](16/empathy-offline.png)|
 |**empty-notif-symbolic**|![](64/empty-notif-symbolic.png)|![](48/empty-notif-symbolic.png)|![](32/empty-notif-symbolic.png)|![](24/empty-notif-symbolic.png)|![](22/empty-notif-symbolic.png)|![](16/empty-notif-symbolic.png)|
 |**exaile-panel**|![](64/exaile-panel.png)|![](48/exaile-panel.png)|![](32/exaile-panel.png)|![](24/exaile-panel.png)|![](22/exaile-panel.png)|![](16/exaile-panel.png)|
 |**exaile-pause**|![](64/exaile-pause.png)|![](48/exaile-pause.png)|![](32/exaile-pause.png)|![](24/exaile-pause.png)|![](22/exaile-pause.png)|![](16/exaile-pause.png)|
 |**fusion-icon-symbolic**|![](64/fusion-icon-symbolic.png)|![](48/fusion-icon-symbolic.png)|![](32/fusion-icon-symbolic.png)|![](24/fusion-icon-symbolic.png)|![](22/fusion-icon-symbolic.png)|![](16/fusion-icon-symbolic.png)|
-|**gnome-dev-wavelan-encrypted**|![](64/gnome-dev-wavelan-encrypted.png)|![](48/gnome-dev-wavelan-encrypted.png)|![](32/gnome-dev-wavelan-encrypted.png)|![](24/gnome-dev-wavelan-encrypted.png)|![](22/gnome-dev-wavelan-encrypted.png)|![](16/gnome-dev-wavelan-encrypted.png)|
+|**gnome-dev-wavelan-encrypted**| | |![](32/gnome-dev-wavelan-encrypted.png)|![](24/gnome-dev-wavelan-encrypted.png)|![](22/gnome-dev-wavelan-encrypted.png)|![](16/gnome-dev-wavelan-encrypted.png)|
 |**gnome-do-panel**|![](64/gnome-do-panel.png)|![](48/gnome-do-panel.png)|![](32/gnome-do-panel.png)|![](24/gnome-do-panel.png)|![](22/gnome-do-panel.png)|![](16/gnome-do-panel.png)|
 |**gnome-do-symbolic**|![](64/gnome-do-symbolic.png)|![](48/gnome-do-symbolic.png)|![](32/gnome-do-symbolic.png)|![](24/gnome-do-symbolic.png)|![](22/gnome-do-symbolic.png)|![](16/gnome-do-symbolic.png)|
-|**gnome-netstatus-disconn**|![](64/gnome-netstatus-disconn.png)|![](48/gnome-netstatus-disconn.png)|![](32/gnome-netstatus-disconn.png)|![](24/gnome-netstatus-disconn.png)|![](22/gnome-netstatus-disconn.png)|![](16/gnome-netstatus-disconn.png)|
-|**gnome-netstatus-error**|![](64/gnome-netstatus-error.png)|![](48/gnome-netstatus-error.png)|![](32/gnome-netstatus-error.png)|![](24/gnome-netstatus-error.png)|![](22/gnome-netstatus-error.png)|![](16/gnome-netstatus-error.png)|
-|**gnome-netstatus-idle**|![](64/gnome-netstatus-idle.png)|![](48/gnome-netstatus-idle.png)|![](32/gnome-netstatus-idle.png)|![](24/gnome-netstatus-idle.png)|![](22/gnome-netstatus-idle.png)|![](16/gnome-netstatus-idle.png)|
+|**gnome-netstatus-disconn**| | |![](32/gnome-netstatus-disconn.png)|![](24/gnome-netstatus-disconn.png)|![](22/gnome-netstatus-disconn.png)|![](16/gnome-netstatus-disconn.png)|
+|**gnome-netstatus-error**| | |![](32/gnome-netstatus-error.png)|![](24/gnome-netstatus-error.png)|![](22/gnome-netstatus-error.png)|![](16/gnome-netstatus-error.png)|
+|**gnome-netstatus-idle**| | |![](32/gnome-netstatus-idle.png)|![](24/gnome-netstatus-idle.png)|![](22/gnome-netstatus-idle.png)|![](16/gnome-netstatus-idle.png)|
 |**gnome-stock-trash-full**|![](64/gnome-stock-trash-full.png)|![](48/gnome-stock-trash-full.png)|![](32/gnome-stock-trash-full.png)|![](24/gnome-stock-trash-full.png)|![](22/gnome-stock-trash-full.png)|![](16/gnome-stock-trash-full.png)|
 |**goldendict-panel**|![](64/goldendict-panel.png)|![](48/goldendict-panel.png)|![](32/goldendict-panel.png)|![](24/goldendict-panel.png)|![](22/goldendict-panel.png)|![](16/goldendict-panel.png)|
 |**gpm-ac-adapter**|![](64/gpm-ac-adapter.png)|![](48/gpm-ac-adapter.png)|![](32/gpm-ac-adapter.png)|![](24/gpm-ac-adapter.png)|![](22/gpm-ac-adapter.png)|![](16/gpm-ac-adapter.png)|
-|**gpm-battery-000**|![](64/gpm-battery-000.png)|![](48/gpm-battery-000.png)|![](32/gpm-battery-000.png)|![](24/gpm-battery-000.png)|![](22/gpm-battery-000.png)|![](16/gpm-battery-000.png)|
-|**gpm-battery-000-charging**|![](64/gpm-battery-000-charging.png)|![](48/gpm-battery-000-charging.png)|![](32/gpm-battery-000-charging.png)|![](24/gpm-battery-000-charging.png)|![](22/gpm-battery-000-charging.png)|![](16/gpm-battery-000-charging.png)|
-|**gpm-battery-020**|![](64/gpm-battery-020.png)|![](48/gpm-battery-020.png)|![](32/gpm-battery-020.png)|![](24/gpm-battery-020.png)|![](22/gpm-battery-020.png)|![](16/gpm-battery-020.png)|
-|**gpm-battery-020-charging**|![](64/gpm-battery-020-charging.png)|![](48/gpm-battery-020-charging.png)|![](32/gpm-battery-020-charging.png)|![](24/gpm-battery-020-charging.png)|![](22/gpm-battery-020-charging.png)|![](16/gpm-battery-020-charging.png)|
-|**gpm-battery-040**|![](64/gpm-battery-040.png)|![](48/gpm-battery-040.png)|![](32/gpm-battery-040.png)|![](24/gpm-battery-040.png)|![](22/gpm-battery-040.png)|![](16/gpm-battery-040.png)|
-|**gpm-battery-040-charging**|![](64/gpm-battery-040-charging.png)|![](48/gpm-battery-040-charging.png)|![](32/gpm-battery-040-charging.png)|![](24/gpm-battery-040-charging.png)|![](22/gpm-battery-040-charging.png)|![](16/gpm-battery-040-charging.png)|
-|**gpm-battery-060**|![](64/gpm-battery-060.png)|![](48/gpm-battery-060.png)|![](32/gpm-battery-060.png)|![](24/gpm-battery-060.png)|![](22/gpm-battery-060.png)|![](16/gpm-battery-060.png)|
-|**gpm-battery-060-charging**|![](64/gpm-battery-060-charging.png)|![](48/gpm-battery-060-charging.png)|![](32/gpm-battery-060-charging.png)|![](24/gpm-battery-060-charging.png)|![](22/gpm-battery-060-charging.png)|![](16/gpm-battery-060-charging.png)|
-|**gpm-battery-080**|![](64/gpm-battery-080.png)|![](48/gpm-battery-080.png)|![](32/gpm-battery-080.png)|![](24/gpm-battery-080.png)|![](22/gpm-battery-080.png)|![](16/gpm-battery-080.png)|
-|**gpm-battery-080-charging**|![](64/gpm-battery-080-charging.png)|![](48/gpm-battery-080-charging.png)|![](32/gpm-battery-080-charging.png)|![](24/gpm-battery-080-charging.png)|![](22/gpm-battery-080-charging.png)|![](16/gpm-battery-080-charging.png)|
-|**gpm-battery-100**|![](64/gpm-battery-100.png)|![](48/gpm-battery-100.png)|![](32/gpm-battery-100.png)|![](24/gpm-battery-100.png)|![](22/gpm-battery-100.png)|![](16/gpm-battery-100.png)|
-|**gpm-battery-100-charging**|![](64/gpm-battery-100-charging.png)|![](48/gpm-battery-100-charging.png)|![](32/gpm-battery-100-charging.png)|![](24/gpm-battery-100-charging.png)|![](22/gpm-battery-100-charging.png)|![](16/gpm-battery-100-charging.png)|
 |**gpm-battery-missing**|![](64/gpm-battery-missing.png)|![](48/gpm-battery-missing.png)|![](32/gpm-battery-missing.png)|![](24/gpm-battery-missing.png)|![](22/gpm-battery-missing.png)|![](16/gpm-battery-missing.png)|
 |**gpm-inhibit**|![](64/gpm-inhibit.png)|![](48/gpm-inhibit.png)|![](32/gpm-inhibit.png)|![](24/gpm-inhibit.png)|![](22/gpm-inhibit.png)|![](16/gpm-inhibit.png)|
 |**gpm-keyboard-000**|![](64/gpm-keyboard-000.png)|![](48/gpm-keyboard-000.png)|![](32/gpm-keyboard-000.png)|![](24/gpm-keyboard-000.png)|![](22/gpm-keyboard-000.png)|![](16/gpm-keyboard-000.png)|
@@ -116,7 +126,6 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**gsm-3g-none**|![](64/gsm-3g-none.png)|![](48/gsm-3g-none.png)|![](32/gsm-3g-none.png)|![](24/gsm-3g-none.png)|![](22/gsm-3g-none.png)|![](16/gsm-3g-none.png)|
 |**gsm-3g-none-secure**|![](64/gsm-3g-none-secure.png)|![](48/gsm-3g-none-secure.png)|![](32/gsm-3g-none-secure.png)|![](24/gsm-3g-none-secure.png)|![](22/gsm-3g-none-secure.png)|![](16/gsm-3g-none-secure.png)|
 |**gtg-panel**|![](64/gtg-panel.png)|![](48/gtg-panel.png)|![](32/gtg-panel.png)|![](24/gtg-panel.png)|![](22/gtg-panel.png)|![](16/gtg-panel.png)|
-|**gtk-dialog-authentication**|![](64/gtk-dialog-authentication.png)|![](48/gtk-dialog-authentication.png)|![](32/gtk-dialog-authentication.png)|![](24/gtk-dialog-authentication.png)|![](22/gtk-dialog-authentication.png)|![](16/gtk-dialog-authentication.png)|
 |**gtk-dialog-authentication-panel**|![](64/gtk-dialog-authentication-panel.png)|![](48/gtk-dialog-authentication-panel.png)|![](32/gtk-dialog-authentication-panel.png)|![](24/gtk-dialog-authentication-panel.png)|![](22/gtk-dialog-authentication-panel.png)|![](16/gtk-dialog-authentication-panel.png)|
 |**guake-tray**|![](64/guake-tray.png)|![](48/guake-tray.png)|![](32/guake-tray.png)|![](24/guake-tray.png)|![](22/guake-tray.png)|![](16/guake-tray.png)|
 |**haguichi-connected**|![](64/haguichi-connected.png)|![](48/haguichi-connected.png)|![](32/haguichi-connected.png)|![](24/haguichi-connected.png)|![](22/haguichi-connected.png)|![](16/haguichi-connected.png)|
@@ -130,17 +139,17 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**im-message-new**|![](64/im-message-new.png)|![](48/im-message-new.png)|![](32/im-message-new.png)|![](24/im-message-new.png)|![](22/im-message-new.png)|![](16/im-message-new.png)|
 |**image-loading**|![](64/image-loading.png)|![](48/image-loading.png)|![](32/image-loading.png)|![](24/image-loading.png)|![](22/image-loading.png)|![](16/image-loading.png)|
 |**image-missing**|![](64/image-missing.png)|![](48/image-missing.png)|![](32/image-missing.png)|![](24/image-missing.png)|![](22/image-missing.png)|![](16/image-missing.png)|
-|**important**|![](64/important.png)|![](48/important.png)|![](32/important.png)|![](24/important.png)|![](22/important.png)|![](16/important.png)|
+|**important**| | | |![](24/important.png)|![](22/important.png)|![](16/important.png)|
 |**indicator-messages**|![](64/indicator-messages.png)|![](48/indicator-messages.png)|![](32/indicator-messages.png)|![](24/indicator-messages.png)|![](22/indicator-messages.png)|![](16/indicator-messages.png)|
 |**indicator-messages-new**|![](64/indicator-messages-new.png)|![](48/indicator-messages-new.png)|![](32/indicator-messages-new.png)|![](24/indicator-messages-new.png)|![](22/indicator-messages-new.png)|![](16/indicator-messages-new.png)|
 |**input-keyboard**|![](64/input-keyboard.png)|![](48/input-keyboard.png)|![](32/input-keyboard.png)|![](24/input-keyboard.png)|![](22/input-keyboard.png)|![](16/input-keyboard.png)|
 |**input-mouse**|![](64/input-mouse.png)|![](48/input-mouse.png)|![](32/input-mouse.png)|![](24/input-mouse.png)|![](22/input-mouse.png)|![](16/input-mouse.png)|
 |**jdownloader-panel**|![](64/jdownloader-panel.png)|![](48/jdownloader-panel.png)|![](32/jdownloader-panel.png)|![](24/jdownloader-panel.png)|![](22/jdownloader-panel.png)|![](16/jdownloader-panel.png)|
 |**keepassx-panel**|![](64/keepassx-panel.png)|![](48/keepassx-panel.png)|![](32/keepassx-panel.png)|![](24/keepassx-panel.png)|![](22/keepassx-panel.png)|![](16/keepassx-panel.png)|
-|**keys**|![](64/keys.png)|![](48/keys.png)|![](32/keys.png)|![](24/keys.png)|![](22/keys.png)|![](16/keys.png)|
+|**keys**|![](64/keys.png)|![](48/keys.png)| |![](24/keys.png)|![](22/keys.png)|![](16/keys.png)|
 |**krb-expiring-ticket**|![](64/krb-expiring-ticket.png)|![](48/krb-expiring-ticket.png)|![](32/krb-expiring-ticket.png)|![](24/krb-expiring-ticket.png)|![](22/krb-expiring-ticket.png)|![](16/krb-expiring-ticket.png)|
 |**krb-no-valid-ticket**|![](64/krb-no-valid-ticket.png)|![](48/krb-no-valid-ticket.png)|![](32/krb-no-valid-ticket.png)|![](24/krb-no-valid-ticket.png)|![](22/krb-no-valid-ticket.png)|![](16/krb-no-valid-ticket.png)|
-|**krb-valid-ticket**|![](64/krb-valid-ticket.png)|![](48/krb-valid-ticket.png)|![](32/krb-valid-ticket.png)|![](24/krb-valid-ticket.png)|![](22/krb-valid-ticket.png)|![](16/krb-valid-ticket.png)|
+|**krb-valid-ticket**| | |![](32/krb-valid-ticket.png)|![](24/krb-valid-ticket.png)|![](22/krb-valid-ticket.png)|![](16/krb-valid-ticket.png)|
 |**kupfer-panel**|![](64/kupfer-panel.png)|![](48/kupfer-panel.png)|![](32/kupfer-panel.png)|![](24/kupfer-panel.png)|![](22/kupfer-panel.png)|![](16/kupfer-panel.png)|
 |**lastfm-panel**|![](64/lastfm-panel.png)|![](48/lastfm-panel.png)|![](32/lastfm-panel.png)|![](24/lastfm-panel.png)|![](22/lastfm-panel.png)|![](16/lastfm-panel.png)|
 |**locked**|![](64/locked.png)|![](48/locked.png)|![](32/locked.png)|![](24/locked.png)|![](22/locked.png)|![](16/locked.png)|
@@ -181,8 +190,8 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**network-vpn**|![](64/network-vpn.png)|![](48/network-vpn.png)|![](32/network-vpn.png)|![](24/network-vpn.png)|![](22/network-vpn.png)|![](16/network-vpn.png)|
 |**network-vpn-acquiring**|![](64/network-vpn-acquiring.png)|![](48/network-vpn-acquiring.png)|![](32/network-vpn-acquiring.png)|![](24/network-vpn-acquiring.png)|![](22/network-vpn-acquiring.png)|![](16/network-vpn-acquiring.png)|
 |**network-wired-activated-limited**|![](64/network-wired-activated-limited.png)|![](48/network-wired-activated-limited.png)|![](32/network-wired-activated-limited.png)|![](24/network-wired-activated-limited.png)|![](22/network-wired-activated-limited.png)|![](16/network-wired-activated-limited.png)|
-|**network-wireless**|![](64/network-wireless.png)|![](48/network-wireless.png)|![](32/network-wireless.png)|![](24/network-wireless.png)|![](22/network-wireless.png)|![](16/network-wireless.png)|
-|**network-wireless-encrypted**|![](64/network-wireless-encrypted.png)|![](48/network-wireless-encrypted.png)|![](32/network-wireless-encrypted.png)|![](24/network-wireless-encrypted.png)|![](22/network-wireless-encrypted.png)|![](16/network-wireless-encrypted.png)|
+|**network-wireless**| | | | | |![](16/network-wireless.png)|
+|**network-wireless-encrypted**|![](64/network-wireless-encrypted.png)|![](48/network-wireless-encrypted.png)| |![](24/network-wireless-encrypted.png)|![](22/network-wireless-encrypted.png)|![](16/network-wireless-encrypted.png)|
 |**new-messages-red**|![](64/new-messages-red.png)|![](48/new-messages-red.png)|![](32/new-messages-red.png)|![](24/new-messages-red.png)|![](22/new-messages-red.png)|![](16/new-messages-red.png)|
 |**nm-adhoc**|![](64/nm-adhoc.png)|![](48/nm-adhoc.png)|![](32/nm-adhoc.png)|![](24/nm-adhoc.png)|![](22/nm-adhoc.png)|![](16/nm-adhoc.png)|
 |**nm-no-connection**|![](64/nm-no-connection.png)|![](48/nm-no-connection.png)|![](32/nm-no-connection.png)|![](24/nm-no-connection.png)|![](22/nm-no-connection.png)|![](16/nm-no-connection.png)|
@@ -214,7 +223,6 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**notification-display-brightness-off**|![](64/notification-display-brightness-off.png)|![](48/notification-display-brightness-off.png)|![](32/notification-display-brightness-off.png)|![](24/notification-display-brightness-off.png)|![](22/notification-display-brightness-off.png)|![](16/notification-display-brightness-off.png)|
 |**notification-message-im**|![](64/notification-message-im.png)|![](48/notification-message-im.png)|![](32/notification-message-im.png)|![](24/notification-message-im.png)|![](22/notification-message-im.png)|![](16/notification-message-im.png)|
 |**notification-network-ethernet-connected**|![](64/notification-network-ethernet-connected.png)|![](48/notification-network-ethernet-connected.png)|![](32/notification-network-ethernet-connected.png)|![](24/notification-network-ethernet-connected.png)|![](22/notification-network-ethernet-connected.png)|![](16/notification-network-ethernet-connected.png)|
-|**notification-network-ethernet-disconnected**|![](64/notification-network-ethernet-disconnected.png)|![](48/notification-network-ethernet-disconnected.png)|![](32/notification-network-ethernet-disconnected.png)|![](24/notification-network-ethernet-disconnected.png)|![](22/notification-network-ethernet-disconnected.png)|![](16/notification-network-ethernet-disconnected.png)|
 |**notification-new-symbolic**|![](64/notification-new-symbolic.png)|![](48/notification-new-symbolic.png)|![](32/notification-new-symbolic.png)|![](24/notification-new-symbolic.png)|![](22/notification-new-symbolic.png)|![](16/notification-new-symbolic.png)|
 |**notification-power-disconnected**|![](64/notification-power-disconnected.png)|![](48/notification-power-disconnected.png)|![](32/notification-power-disconnected.png)|![](24/notification-power-disconnected.png)|![](22/notification-power-disconnected.png)|![](16/notification-power-disconnected.png)|
 |**notification-printer-error**|![](64/notification-printer-error.png)|![](48/notification-printer-error.png)|![](32/notification-printer-error.png)|![](24/notification-printer-error.png)|![](22/notification-printer-error.png)|![](16/notification-printer-error.png)|
@@ -234,7 +242,6 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**radiotray_off**|![](64/radiotray_off.png)|![](48/radiotray_off.png)|![](32/radiotray_off.png)|![](24/radiotray_off.png)|![](22/radiotray_off.png)|![](16/radiotray_off.png)|
 |**radiotray_on**|![](64/radiotray_on.png)|![](48/radiotray_on.png)|![](32/radiotray_on.png)|![](24/radiotray_on.png)|![](22/radiotray_on.png)|![](16/radiotray_on.png)|
 |**reboot-notifier**|![](64/reboot-notifier.png)|![](48/reboot-notifier.png)|![](32/reboot-notifier.png)|![](24/reboot-notifier.png)|![](22/reboot-notifier.png)|![](16/reboot-notifier.png)|
-|**rhythmbox-panel**|![](64/rhythmbox-panel.png)|![](48/rhythmbox-panel.png)|![](32/rhythmbox-panel.png)|![](24/rhythmbox-panel.png)|![](22/rhythmbox-panel.png)|![](16/rhythmbox-panel.png)|
 |**security-high**|![](64/security-high.png)|![](48/security-high.png)|![](32/security-high.png)|![](24/security-high.png)|![](22/security-high.png)|![](16/security-high.png)|
 |**security-low**|![](64/security-low.png)|![](48/security-low.png)|![](32/security-low.png)|![](24/security-low.png)|![](22/security-low.png)|![](16/security-low.png)|
 |**security-medium**|![](64/security-medium.png)|![](48/security-medium.png)|![](32/security-medium.png)|![](24/security-medium.png)|![](22/security-medium.png)|![](16/security-medium.png)|
@@ -256,28 +263,27 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**status_lock**|![](64/status_lock.png)|![](48/status_lock.png)|![](32/status_lock.png)|![](24/status_lock.png)|![](22/status_lock.png)|![](16/status_lock.png)|
 |**steadyflow-alert-panel**|![](64/steadyflow-alert-panel.png)|![](48/steadyflow-alert-panel.png)|![](32/steadyflow-alert-panel.png)|![](24/steadyflow-alert-panel.png)|![](22/steadyflow-alert-panel.png)|![](16/steadyflow-alert-panel.png)|
 |**steadyflow-panel**|![](64/steadyflow-panel.png)|![](48/steadyflow-panel.png)|![](32/steadyflow-panel.png)|![](24/steadyflow-panel.png)|![](22/steadyflow-panel.png)|![](16/steadyflow-panel.png)|
-|**stock_appointment-reminder**|![](64/stock_appointment-reminder.png)|![](48/stock_appointment-reminder.png)|![](32/stock_appointment-reminder.png)|![](24/stock_appointment-reminder.png)|![](22/stock_appointment-reminder.png)|![](16/stock_appointment-reminder.png)|
-|**stock_appointment-reminder-excl**|![](64/stock_appointment-reminder-excl.png)|![](48/stock_appointment-reminder-excl.png)|![](32/stock_appointment-reminder-excl.png)|![](24/stock_appointment-reminder-excl.png)|![](22/stock_appointment-reminder-excl.png)|![](16/stock_appointment-reminder-excl.png)|
-|**stock_attach**|![](64/stock_attach.png)|![](48/stock_attach.png)|![](32/stock_attach.png)|![](24/stock_attach.png)|![](22/stock_attach.png)|![](16/stock_attach.png)|
-|**stock_lock**|![](64/stock_lock.png)|![](48/stock_lock.png)|![](32/stock_lock.png)|![](24/stock_lock.png)|![](22/stock_lock.png)|![](16/stock_lock.png)|
-|**stock_lock-broken**|![](64/stock_lock-broken.png)|![](48/stock_lock-broken.png)|![](32/stock_lock-broken.png)|![](24/stock_lock-broken.png)|![](22/stock_lock-broken.png)|![](16/stock_lock-broken.png)|
-|**stock_lock-ok**|![](64/stock_lock-ok.png)|![](48/stock_lock-ok.png)|![](32/stock_lock-ok.png)|![](24/stock_lock-ok.png)|![](22/stock_lock-ok.png)|![](16/stock_lock-ok.png)|
-|**stock_lock-open**|![](64/stock_lock-open.png)|![](48/stock_lock-open.png)|![](32/stock_lock-open.png)|![](24/stock_lock-open.png)|![](22/stock_lock-open.png)|![](16/stock_lock-open.png)|
-|**stock_mail-open**|![](64/stock_mail-open.png)|![](48/stock_mail-open.png)|![](32/stock_mail-open.png)|![](24/stock_mail-open.png)|![](22/stock_mail-open.png)|![](16/stock_mail-open.png)|
-|**stock_mail-replied**|![](64/stock_mail-replied.png)|![](48/stock_mail-replied.png)|![](32/stock_mail-replied.png)|![](24/stock_mail-replied.png)|![](22/stock_mail-replied.png)|![](16/stock_mail-replied.png)|
-|**stock_repeat**|![](64/stock_repeat.png)|![](48/stock_repeat.png)|![](32/stock_repeat.png)|![](24/stock_repeat.png)|![](22/stock_repeat.png)|![](16/stock_repeat.png)|
-|**stock_shuffle**|![](64/stock_shuffle.png)|![](48/stock_shuffle.png)|![](32/stock_shuffle.png)|![](24/stock_shuffle.png)|![](22/stock_shuffle.png)|![](16/stock_shuffle.png)|
+|**stock_appointment-reminder**| | | |![](24/stock_appointment-reminder.png)|![](22/stock_appointment-reminder.png)|![](16/stock_appointment-reminder.png)|
+|**stock_appointment-reminder-excl**| | | |![](24/stock_appointment-reminder-excl.png)|![](22/stock_appointment-reminder-excl.png)|![](16/stock_appointment-reminder-excl.png)|
+|**stock_attach**| | | |![](24/stock_attach.png)|![](22/stock_attach.png)|![](16/stock_attach.png)|
+|**stock_lock-broken**| | | |![](24/stock_lock-broken.png)|![](22/stock_lock-broken.png)|![](16/stock_lock-broken.png)|
+|**stock_lock-ok**| | | |![](24/stock_lock-ok.png)|![](22/stock_lock-ok.png)|![](16/stock_lock-ok.png)|
+|**stock_lock-open**| | | |![](24/stock_lock-open.png)|![](22/stock_lock-open.png)|![](16/stock_lock-open.png)|
+|**stock_mail-open**| | | |![](24/stock_mail-open.png)|![](22/stock_mail-open.png)|![](16/stock_mail-open.png)|
+|**stock_mail-replied**| | | |![](24/stock_mail-replied.png)|![](22/stock_mail-replied.png)|![](16/stock_mail-replied.png)|
+|**stock_repeat**| | | |![](24/stock_repeat.png)|![](22/stock_repeat.png)|![](16/stock_repeat.png)|
+|**stock_shuffle**| | | |![](24/stock_shuffle.png)|![](22/stock_shuffle.png)|![](16/stock_shuffle.png)|
 |**stock_trash_full**|![](64/stock_trash_full.png)|![](48/stock_trash_full.png)|![](32/stock_trash_full.png)|![](24/stock_trash_full.png)|![](22/stock_trash_full.png)|![](16/stock_trash_full.png)|
-|**stock_weather-cloudy**|![](64/stock_weather-cloudy.png)|![](48/stock_weather-cloudy.png)|![](32/stock_weather-cloudy.png)|![](24/stock_weather-cloudy.png)|![](22/stock_weather-cloudy.png)|![](16/stock_weather-cloudy.png)|
-|**stock_weather-few-clouds**|![](64/stock_weather-few-clouds.png)|![](48/stock_weather-few-clouds.png)|![](32/stock_weather-few-clouds.png)|![](24/stock_weather-few-clouds.png)|![](22/stock_weather-few-clouds.png)|![](16/stock_weather-few-clouds.png)|
-|**stock_weather-fog**|![](64/stock_weather-fog.png)|![](48/stock_weather-fog.png)|![](32/stock_weather-fog.png)|![](24/stock_weather-fog.png)|![](22/stock_weather-fog.png)|![](16/stock_weather-fog.png)|
-|**stock_weather-night-clear**|![](64/stock_weather-night-clear.png)|![](48/stock_weather-night-clear.png)|![](32/stock_weather-night-clear.png)|![](24/stock_weather-night-clear.png)|![](22/stock_weather-night-clear.png)|![](16/stock_weather-night-clear.png)|
-|**stock_weather-night-few-clouds**|![](64/stock_weather-night-few-clouds.png)|![](48/stock_weather-night-few-clouds.png)|![](32/stock_weather-night-few-clouds.png)|![](24/stock_weather-night-few-clouds.png)|![](22/stock_weather-night-few-clouds.png)|![](16/stock_weather-night-few-clouds.png)|
-|**stock_weather-showers**|![](64/stock_weather-showers.png)|![](48/stock_weather-showers.png)|![](32/stock_weather-showers.png)|![](24/stock_weather-showers.png)|![](22/stock_weather-showers.png)|![](16/stock_weather-showers.png)|
-|**stock_weather-snow**|![](64/stock_weather-snow.png)|![](48/stock_weather-snow.png)|![](32/stock_weather-snow.png)|![](24/stock_weather-snow.png)|![](22/stock_weather-snow.png)|![](16/stock_weather-snow.png)|
-|**stock_weather-storm**|![](64/stock_weather-storm.png)|![](48/stock_weather-storm.png)|![](32/stock_weather-storm.png)|![](24/stock_weather-storm.png)|![](22/stock_weather-storm.png)|![](16/stock_weather-storm.png)|
-|**stock_weather-sunny**|![](64/stock_weather-sunny.png)|![](48/stock_weather-sunny.png)|![](32/stock_weather-sunny.png)|![](24/stock_weather-sunny.png)|![](22/stock_weather-sunny.png)|![](16/stock_weather-sunny.png)|
-|**sunny**|![](64/sunny.png)|![](48/sunny.png)|![](32/sunny.png)|![](24/sunny.png)|![](22/sunny.png)|![](16/sunny.png)|
+|**stock_weather-cloudy**| | | |![](24/stock_weather-cloudy.png)|![](22/stock_weather-cloudy.png)|![](16/stock_weather-cloudy.png)|
+|**stock_weather-few-clouds**| | | |![](24/stock_weather-few-clouds.png)|![](22/stock_weather-few-clouds.png)|![](16/stock_weather-few-clouds.png)|
+|**stock_weather-fog**| | | |![](24/stock_weather-fog.png)|![](22/stock_weather-fog.png)|![](16/stock_weather-fog.png)|
+|**stock_weather-night-clear**| | | |![](24/stock_weather-night-clear.png)|![](22/stock_weather-night-clear.png)| |
+|**stock_weather-night-few-clouds**| | | |![](24/stock_weather-night-few-clouds.png)|![](22/stock_weather-night-few-clouds.png)|![](16/stock_weather-night-few-clouds.png)|
+|**stock_weather-showers**| | | |![](24/stock_weather-showers.png)|![](22/stock_weather-showers.png)|![](16/stock_weather-showers.png)|
+|**stock_weather-snow**| | | |![](24/stock_weather-snow.png)|![](22/stock_weather-snow.png)|![](16/stock_weather-snow.png)|
+|**stock_weather-storm**| | | |![](24/stock_weather-storm.png)|![](22/stock_weather-storm.png)|![](16/stock_weather-storm.png)|
+|**stock_weather-sunny**| | | |![](24/stock_weather-sunny.png)|![](22/stock_weather-sunny.png)|![](16/stock_weather-sunny.png)|
+|**sunny**| | | |![](24/sunny.png)|![](22/sunny.png)|![](16/sunny.png)|
 |**system-devices-panel**|![](64/system-devices-panel.png)|![](48/system-devices-panel.png)|![](32/system-devices-panel.png)|![](24/system-devices-panel.png)|![](22/system-devices-panel.png)|![](16/system-devices-panel.png)|
 |**system-devices-panel-alert**|![](64/system-devices-panel-alert.png)|![](48/system-devices-panel-alert.png)|![](32/system-devices-panel-alert.png)|![](24/system-devices-panel-alert.png)|![](22/system-devices-panel-alert.png)|![](16/system-devices-panel-alert.png)|
 |**system-devices-panel-information**|![](64/system-devices-panel-information.png)|![](48/system-devices-panel-information.png)|![](32/system-devices-panel-information.png)|![](24/system-devices-panel-information.png)|![](22/system-devices-panel-information.png)|![](16/system-devices-panel-information.png)|
@@ -287,24 +293,23 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**system-shutdown-panel-restart**|![](64/system-shutdown-panel-restart.png)|![](48/system-shutdown-panel-restart.png)|![](32/system-shutdown-panel-restart.png)|![](24/system-shutdown-panel-restart.png)|![](22/system-shutdown-panel-restart.png)|![](16/system-shutdown-panel-restart.png)|
 |**task-due**|![](64/task-due.png)|![](48/task-due.png)|![](32/task-due.png)|![](24/task-due.png)|![](22/task-due.png)|![](16/task-due.png)|
 |**task-past-due**|![](64/task-past-due.png)|![](48/task-past-due.png)|![](32/task-past-due.png)|![](24/task-past-due.png)|![](22/task-past-due.png)|![](16/task-past-due.png)|
-|**transmission-tray-icon**|![](64/transmission-tray-icon.png)|![](48/transmission-tray-icon.png)|![](32/transmission-tray-icon.png)|![](24/transmission-tray-icon.png)|![](22/transmission-tray-icon.png)|![](16/transmission-tray-icon.png)|
 |**ubuntuone-client-error**|![](64/ubuntuone-client-error.png)|![](48/ubuntuone-client-error.png)|![](32/ubuntuone-client-error.png)|![](24/ubuntuone-client-error.png)|![](22/ubuntuone-client-error.png)|![](16/ubuntuone-client-error.png)|
 |**ubuntuone-client-idle**|![](64/ubuntuone-client-idle.png)|![](48/ubuntuone-client-idle.png)|![](32/ubuntuone-client-idle.png)|![](24/ubuntuone-client-idle.png)|![](22/ubuntuone-client-idle.png)|![](16/ubuntuone-client-idle.png)|
 |**ubuntuone-client-offline**|![](64/ubuntuone-client-offline.png)|![](48/ubuntuone-client-offline.png)|![](32/ubuntuone-client-offline.png)|![](24/ubuntuone-client-offline.png)|![](22/ubuntuone-client-offline.png)|![](16/ubuntuone-client-offline.png)|
 |**ubuntuone-client-updating**|![](64/ubuntuone-client-updating.png)|![](48/ubuntuone-client-updating.png)|![](32/ubuntuone-client-updating.png)|![](24/ubuntuone-client-updating.png)|![](22/ubuntuone-client-updating.png)|![](16/ubuntuone-client-updating.png)|
-|**user-available**|![](64/user-available.png)|![](48/user-available.png)|![](32/user-available.png)|![](24/user-available.png)|![](22/user-available.png)|![](16/user-available.png)|
+|**user-available**| | | | | |![](16/user-available.png)|
 |**user-available-panel**|![](64/user-available-panel.png)|![](48/user-available-panel.png)|![](32/user-available-panel.png)|![](24/user-available-panel.png)|![](22/user-available-panel.png)|![](16/user-available-panel.png)|
-|**user-away**|![](64/user-away.png)|![](48/user-away.png)|![](32/user-away.png)|![](24/user-away.png)|![](22/user-away.png)|![](16/user-away.png)|
+|**user-away**| | | | | |![](16/user-away.png)|
 |**user-away-panel**|![](64/user-away-panel.png)|![](48/user-away-panel.png)|![](32/user-away-panel.png)|![](24/user-away-panel.png)|![](22/user-away-panel.png)|![](16/user-away-panel.png)|
-|**user-busy**|![](64/user-busy.png)|![](48/user-busy.png)|![](32/user-busy.png)|![](24/user-busy.png)|![](22/user-busy.png)|![](16/user-busy.png)|
+|**user-busy**| | | | | |![](16/user-busy.png)|
 |**user-busy-panel**|![](64/user-busy-panel.png)|![](48/user-busy-panel.png)|![](32/user-busy-panel.png)|![](24/user-busy-panel.png)|![](22/user-busy-panel.png)|![](16/user-busy-panel.png)|
 |**user-idle**|![](64/user-idle.png)|![](48/user-idle.png)|![](32/user-idle.png)|![](24/user-idle.png)|![](22/user-idle.png)|![](16/user-idle.png)|
 |**user-idle-panel**|![](64/user-idle-panel.png)|![](48/user-idle-panel.png)|![](32/user-idle-panel.png)|![](24/user-idle-panel.png)|![](22/user-idle-panel.png)|![](16/user-idle-panel.png)|
 |**user-indeterminate**|![](64/user-indeterminate.png)|![](48/user-indeterminate.png)|![](32/user-indeterminate.png)|![](24/user-indeterminate.png)|![](22/user-indeterminate.png)|![](16/user-indeterminate.png)|
 |**user-indeterminate-panel**|![](64/user-indeterminate-panel.png)|![](48/user-indeterminate-panel.png)|![](32/user-indeterminate-panel.png)|![](24/user-indeterminate-panel.png)|![](22/user-indeterminate-panel.png)|![](16/user-indeterminate-panel.png)|
-|**user-invisible**|![](64/user-invisible.png)|![](48/user-invisible.png)|![](32/user-invisible.png)|![](24/user-invisible.png)|![](22/user-invisible.png)|![](16/user-invisible.png)|
+|**user-invisible**| | | | | |![](16/user-invisible.png)|
 |**user-invisible-panel**|![](64/user-invisible-panel.png)|![](48/user-invisible-panel.png)|![](32/user-invisible-panel.png)|![](24/user-invisible-panel.png)|![](22/user-invisible-panel.png)|![](16/user-invisible-panel.png)|
-|**user-offline**|![](64/user-offline.png)|![](48/user-offline.png)|![](32/user-offline.png)|![](24/user-offline.png)|![](22/user-offline.png)|![](16/user-offline.png)|
+|**user-offline**| | | | | |![](16/user-offline.png)|
 |**user-offline-panel**|![](64/user-offline-panel.png)|![](48/user-offline-panel.png)|![](32/user-offline-panel.png)|![](24/user-offline-panel.png)|![](22/user-offline-panel.png)|![](16/user-offline-panel.png)|
 |**user-status-pending**|![](64/user-status-pending.png)|![](48/user-status-pending.png)|![](32/user-status-pending.png)|![](24/user-status-pending.png)|![](22/user-status-pending.png)|![](16/user-status-pending.png)|
 |**user-typing**|![](64/user-typing.png)|![](48/user-typing.png)|![](32/user-typing.png)|![](24/user-typing.png)|![](22/user-typing.png)|![](16/user-typing.png)|
@@ -322,13 +327,11 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**weather-showers-scattered**|![](64/weather-showers-scattered.png)|![](48/weather-showers-scattered.png)|![](32/weather-showers-scattered.png)|![](24/weather-showers-scattered.png)|![](22/weather-showers-scattered.png)|![](16/weather-showers-scattered.png)|
 |**weather-snow**|![](64/weather-snow.png)|![](48/weather-snow.png)|![](32/weather-snow.png)|![](24/weather-snow.png)|![](22/weather-snow.png)|![](16/weather-snow.png)|
 |**weather-storm**|![](64/weather-storm.png)|![](48/weather-storm.png)|![](32/weather-storm.png)|![](24/weather-storm.png)|![](22/weather-storm.png)|![](16/weather-storm.png)|
-|**xchat-panel**|![](64/xchat-panel.png)|![](48/xchat-panel.png)|![](32/xchat-panel.png)|![](24/xchat-panel.png)|![](22/xchat-panel.png)|![](16/xchat-panel.png)|
-|**xfce-system-lock**|![](64/xfce-system-lock.png)|![](48/xfce-system-lock.png)|![](32/xfce-system-lock.png)|![](24/xfce-system-lock.png)|![](22/xfce-system-lock.png)|![](16/xfce-system-lock.png)|
-|**xfce-unknown**|![](64/xfce-unknown.png)|![](48/xfce-unknown.png)|![](32/xfce-unknown.png)|![](24/xfce-unknown.png)|![](22/xfce-unknown.png)|![](16/xfce-unknown.png)|
+|**xfce-unknown**|![](64/xfce-unknown.png)|![](48/xfce-unknown.png)| |![](24/xfce-unknown.png)| |![](16/xfce-unknown.png)|
 |**xfce4-terminal**|![](64/xfce4-terminal.png)|![](48/xfce4-terminal.png)|![](32/xfce4-terminal.png)|![](24/xfce4-terminal.png)|![](22/xfce4-terminal.png)|![](16/xfce4-terminal.png)|
 |**xfpm-brightness-keyboard**|![](64/xfpm-brightness-keyboard.png)|![](48/xfpm-brightness-keyboard.png)|![](32/xfpm-brightness-keyboard.png)|![](24/xfpm-brightness-keyboard.png)|![](22/xfpm-brightness-keyboard.png)|![](16/xfpm-brightness-keyboard.png)|
 |**xfpm-brightness-lcd**|![](64/xfpm-brightness-lcd.png)|![](48/xfpm-brightness-lcd.png)|![](32/xfpm-brightness-lcd.png)|![](24/xfpm-brightness-lcd.png)|![](22/xfpm-brightness-lcd.png)|![](16/xfpm-brightness-lcd.png)|
-|**xfpm-keyboard-030**|![](64/xfpm-keyboard-030.png)|![](48/xfpm-keyboard-030.png)|![](32/xfpm-keyboard-030.png)|![](24/xfpm-keyboard-030.png)|![](22/xfpm-keyboard-030.png)|![](16/xfpm-keyboard-030.png)|
-|**xfpm-mouse-030**|![](64/xfpm-mouse-030.png)|![](48/xfpm-mouse-030.png)|![](32/xfpm-mouse-030.png)|![](24/xfpm-mouse-030.png)|![](22/xfpm-mouse-030.png)|![](16/xfpm-mouse-030.png)|
+|**xfpm-keyboard-030**|![](64/xfpm-keyboard-030.png)|![](48/xfpm-keyboard-030.png)|![](32/xfpm-keyboard-030.png)|![](24/xfpm-keyboard-030.png)|![](22/xfpm-keyboard-030.png)| |
+|**xfpm-mouse-030**|![](64/xfpm-mouse-030.png)|![](48/xfpm-mouse-030.png)|![](32/xfpm-mouse-030.png)|![](24/xfpm-mouse-030.png)|![](22/xfpm-mouse-030.png)| |
 |**xfpm-phone-030**|![](64/xfpm-phone-030.png)|![](48/xfpm-phone-030.png)|![](32/xfpm-phone-030.png)|![](24/xfpm-phone-030.png)|![](22/xfpm-phone-030.png)|![](16/xfpm-phone-030.png)|
 |**zim-panel**|![](64/zim-panel.png)|![](48/zim-panel.png)|![](32/zim-panel.png)|![](24/zim-panel.png)|![](22/zim-panel.png)|![](16/zim-panel.png)|

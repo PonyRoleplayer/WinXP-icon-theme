@@ -27,7 +27,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**call-stop**|![](64/call-stop.png)|![](48/call-stop.png)|![](32/call-stop.png)|![](24/call-stop.png)|![](22/call-stop.png)|![](16/call-stop.png)|
 |**color-picker**|![](64/color-picker.png)|![](48/color-picker.png)|![](32/color-picker.png)|![](24/color-picker.png)|![](22/color-picker.png)|![](16/color-picker.png)|
 |**color-select**|![](64/color-select.png)|![](48/color-select.png)|![](32/color-select.png)|![](24/color-select.png)|![](22/color-select.png)|![](16/color-select.png)|
-|**configure**|![](64/configure.png)|![](48/configure.png)|![](32/configure.png)|![](24/configure.png)|![](22/configure.png)|![](16/configure.png)|
+|**configure**|![](64/configure.png)|![](48/configure.png)|![](32/configure.png)|![](24/configure.png)|![](22/configure.png)| |
 |**contact-new**|![](64/contact-new.png)|![](48/contact-new.png)|![](32/contact-new.png)|![](24/contact-new.png)|![](22/contact-new.png)|![](16/contact-new.png)|
 |**dialog-cancel**|![](64/dialog-cancel.png)|![](48/dialog-cancel.png)|![](32/dialog-cancel.png)|![](24/dialog-cancel.png)|![](22/dialog-cancel.png)|![](16/dialog-cancel.png)|
 |**dialog-ok**|![](64/dialog-ok.png)|![](48/dialog-ok.png)|![](32/dialog-ok.png)|![](24/dialog-ok.png)|![](22/dialog-ok.png)|![](16/dialog-ok.png)|
@@ -76,7 +76,6 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**edit-select-all**|![](64/edit-select-all.png)|![](48/edit-select-all.png)|![](32/edit-select-all.png)|![](24/edit-select-all.png)|![](22/edit-select-all.png)|![](16/edit-select-all.png)|
 |**edit-select-symbolic**|![](64/edit-select-symbolic.png)|![](48/edit-select-symbolic.png)|![](32/edit-select-symbolic.png)|![](24/edit-select-symbolic.png)|![](22/edit-select-symbolic.png)|![](16/edit-select-symbolic.png)|
 |**edit-undo**|![](64/edit-undo.png)|![](48/edit-undo.png)|![](32/edit-undo.png)|![](24/edit-undo.png)|![](22/edit-undo.png)|![](16/edit-undo.png)|
-|**epiphany-download**|![](64/epiphany-download.png)|![](48/epiphany-download.png)|![](32/epiphany-download.png)|![](24/epiphany-download.png)|![](22/epiphany-download.png)|![](16/epiphany-download.png)|
 |**event-new**|![](64/event-new.png)|![](48/event-new.png)|![](32/event-new.png)|![](24/event-new.png)|![](22/event-new.png)|![](16/event-new.png)|
 |**extract-archive**|![](64/extract-archive.png)|![](48/extract-archive.png)|![](32/extract-archive.png)|![](24/extract-archive.png)|![](22/extract-archive.png)|![](16/extract-archive.png)|
 |**find**|![](64/find.png)|![](48/find.png)|![](32/find.png)|![](24/find.png)|![](22/find.png)|![](16/find.png)|
@@ -101,7 +100,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**format-text-smaller**|![](64/format-text-smaller.png)|![](48/format-text-smaller.png)|![](32/format-text-smaller.png)|![](24/format-text-smaller.png)|![](22/format-text-smaller.png)|![](16/format-text-smaller.png)|
 |**format-text-strikethrough**|![](64/format-text-strikethrough.png)|![](48/format-text-strikethrough.png)|![](32/format-text-strikethrough.png)|![](24/format-text-strikethrough.png)|![](22/format-text-strikethrough.png)|![](16/format-text-strikethrough.png)|
 |**format-text-underline**|![](64/format-text-underline.png)|![](48/format-text-underline.png)|![](32/format-text-underline.png)|![](24/format-text-underline.png)|![](22/format-text-underline.png)|![](16/format-text-underline.png)|
-|**gnome-stock-text-unindent**|![](64/gnome-stock-text-unindent.png)|![](48/gnome-stock-text-unindent.png)|![](32/gnome-stock-text-unindent.png)|![](24/gnome-stock-text-unindent.png)|![](22/gnome-stock-text-unindent.png)|![](16/gnome-stock-text-unindent.png)|
+|**gnome-stock-text-unindent**| | |![](32/gnome-stock-text-unindent.png)|![](24/gnome-stock-text-unindent.png)|![](22/gnome-stock-text-unindent.png)|![](16/gnome-stock-text-unindent.png)|
 |**go-bottom**|![](64/go-bottom.png)|![](48/go-bottom.png)|![](32/go-bottom.png)|![](24/go-bottom.png)|![](22/go-bottom.png)|![](16/go-bottom.png)|
 |**go-down**|![](64/go-down.png)|![](48/go-down.png)|![](32/go-down.png)|![](24/go-down.png)|![](22/go-down.png)|![](16/go-down.png)|
 |**go-first**|![](64/go-first.png)|![](48/go-first.png)|![](32/go-first.png)|![](24/go-first.png)|![](22/go-first.png)|![](16/go-first.png)|
@@ -117,9 +116,8 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**gtk-print-paused**|![](64/gtk-print-paused.png)|![](48/gtk-print-paused.png)|![](32/gtk-print-paused.png)|![](24/gtk-print-paused.png)|![](22/gtk-print-paused.png)|![](16/gtk-print-paused.png)|
 |**gtk-print-report**|![](64/gtk-print-report.png)|![](48/gtk-print-report.png)|![](32/gtk-print-report.png)|![](24/gtk-print-report.png)|![](22/gtk-print-report.png)|![](16/gtk-print-report.png)|
 |**gtk-print-warning**|![](64/gtk-print-warning.png)|![](48/gtk-print-warning.png)|![](32/gtk-print-warning.png)|![](24/gtk-print-warning.png)|![](22/gtk-print-warning.png)|![](16/gtk-print-warning.png)|
-|**gtk-revert-to-saved-ltr**|![](64/gtk-revert-to-saved-ltr.png)|![](48/gtk-revert-to-saved-ltr.png)|![](32/gtk-revert-to-saved-ltr.png)|![](24/gtk-revert-to-saved-ltr.png)|![](22/gtk-revert-to-saved-ltr.png)|![](16/gtk-revert-to-saved-ltr.png)|
-|**gtk-spell-check**|![](64/gtk-spell-check.png)|![](48/gtk-spell-check.png)|![](32/gtk-spell-check.png)|![](24/gtk-spell-check.png)|![](22/gtk-spell-check.png)|![](16/gtk-spell-check.png)|
-|**gtk-zoom-out**|![](64/gtk-zoom-out.png)|![](48/gtk-zoom-out.png)|![](32/gtk-zoom-out.png)|![](24/gtk-zoom-out.png)|![](22/gtk-zoom-out.png)|![](16/gtk-zoom-out.png)|
+|**gtk-revert-to-saved-ltr**| |![](48/gtk-revert-to-saved-ltr.png)|![](32/gtk-revert-to-saved-ltr.png)|![](24/gtk-revert-to-saved-ltr.png)|![](22/gtk-revert-to-saved-ltr.png)|![](16/gtk-revert-to-saved-ltr.png)|
+|**gtk-spell-check**| | |![](32/gtk-spell-check.png)|![](24/gtk-spell-check.png)|![](22/gtk-spell-check.png)|![](16/gtk-spell-check.png)|
 |**help-about**|![](64/help-about.png)|![](48/help-about.png)|![](32/help-about.png)|![](24/help-about.png)|![](22/help-about.png)|![](16/help-about.png)|
 |**help-faq**|![](64/help-faq.png)|![](48/help-faq.png)|![](32/help-faq.png)|![](24/help-faq.png)|![](22/help-faq.png)|![](16/help-faq.png)|
 |**im-message-new**|![](64/im-message-new.png)|![](48/im-message-new.png)|![](32/im-message-new.png)|![](24/im-message-new.png)|![](22/im-message-new.png)|![](16/im-message-new.png)|
@@ -139,7 +137,6 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**lock**|![](64/lock.png)|![](48/lock.png)|![](32/lock.png)|![](24/lock.png)|![](22/lock.png)|![](16/lock.png)|
 |**lpi-translate**|![](64/lpi-translate.png)|![](48/lpi-translate.png)|![](32/lpi-translate.png)|![](24/lpi-translate.png)|![](22/lpi-translate.png)|![](16/lpi-translate.png)|
 |**mail-archive**|![](64/mail-archive.png)|![](48/mail-archive.png)|![](32/mail-archive.png)|![](24/mail-archive.png)|![](22/mail-archive.png)|![](16/mail-archive.png)|
-|**mail-attachment**|![](64/mail-attachment.png)|![](48/mail-attachment.png)|![](32/mail-attachment.png)|![](24/mail-attachment.png)|![](22/mail-attachment.png)|![](16/mail-attachment.png)|
 |**mail-copy**|![](64/mail-copy.png)|![](48/mail-copy.png)|![](32/mail-copy.png)|![](24/mail-copy.png)|![](22/mail-copy.png)|![](16/mail-copy.png)|
 |**mail-forward**|![](64/mail-forward.png)|![](48/mail-forward.png)|![](32/mail-forward.png)|![](24/mail-forward.png)|![](22/mail-forward.png)|![](16/mail-forward.png)|
 |**mail-forward-all**|![](64/mail-forward-all.png)|![](48/mail-forward-all.png)|![](32/mail-forward-all.png)|![](24/mail-forward-all.png)|![](22/mail-forward-all.png)|![](16/mail-forward-all.png)|
@@ -150,13 +147,13 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**mail-mark-read**|![](64/mail-mark-read.png)|![](48/mail-mark-read.png)|![](32/mail-mark-read.png)|![](24/mail-mark-read.png)|![](22/mail-mark-read.png)|![](16/mail-mark-read.png)|
 |**mail-mark-unread**|![](64/mail-mark-unread.png)|![](48/mail-mark-unread.png)|![](32/mail-mark-unread.png)|![](24/mail-mark-unread.png)|![](22/mail-mark-unread.png)|![](16/mail-mark-unread.png)|
 |**mail-message-new**|![](64/mail-message-new.png)|![](48/mail-message-new.png)|![](32/mail-message-new.png)|![](24/mail-message-new.png)|![](22/mail-message-new.png)|![](16/mail-message-new.png)|
-|**mail-move**|![](64/mail-move.png)|![](48/mail-move.png)|![](32/mail-move.png)|![](24/mail-move.png)|![](22/mail-move.png)|![](16/mail-move.png)|
+|**mail-move**|![](64/mail-move.png)|![](48/mail-move.png)|![](32/mail-move.png)|![](24/mail-move.png)|![](22/mail-move.png)| |
 |**mail-outbox**|![](64/mail-outbox.png)|![](48/mail-outbox.png)|![](32/mail-outbox.png)|![](24/mail-outbox.png)|![](22/mail-outbox.png)|![](16/mail-outbox.png)|
 |**mail-reply-all**|![](64/mail-reply-all.png)|![](48/mail-reply-all.png)|![](32/mail-reply-all.png)|![](24/mail-reply-all.png)|![](22/mail-reply-all.png)|![](16/mail-reply-all.png)|
 |**mail-reply-sender**|![](64/mail-reply-sender.png)|![](48/mail-reply-sender.png)|![](32/mail-reply-sender.png)|![](24/mail-reply-sender.png)|![](22/mail-reply-sender.png)|![](16/mail-reply-sender.png)|
 |**mail-send**|![](64/mail-send.png)|![](48/mail-send.png)|![](32/mail-send.png)|![](24/mail-send.png)|![](22/mail-send.png)|![](16/mail-send.png)|
 |**mail-send-receive**|![](64/mail-send-receive.png)|![](48/mail-send-receive.png)|![](32/mail-send-receive.png)|![](24/mail-send-receive.png)|![](22/mail-send-receive.png)|![](16/mail-send-receive.png)|
-|**mail_spam**|![](64/mail_spam.png)|![](48/mail_spam.png)|![](32/mail_spam.png)|![](24/mail_spam.png)|![](22/mail_spam.png)|![](16/mail_spam.png)|
+|**mail_spam**|![](64/mail_spam.png)|![](48/mail_spam.png)|![](32/mail_spam.png)|![](24/mail_spam.png)|![](22/mail_spam.png)| |
 |**media-eject**|![](64/media-eject.png)|![](48/media-eject.png)|![](32/media-eject.png)|![](24/media-eject.png)|![](22/media-eject.png)|![](16/media-eject.png)|
 |**media-eq**|![](64/media-eq.png)|![](48/media-eq.png)|![](32/media-eq.png)|![](24/media-eq.png)|![](22/media-eq.png)|![](16/media-eq.png)|
 |**media-import-audio-cd**|![](64/media-import-audio-cd.png)|![](48/media-import-audio-cd.png)|![](32/media-import-audio-cd.png)|![](24/media-import-audio-cd.png)|![](22/media-import-audio-cd.png)|![](16/media-import-audio-cd.png)|
@@ -246,25 +243,23 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**selection-remove**|![](64/selection-remove.png)|![](48/selection-remove.png)|![](32/selection-remove.png)|![](24/selection-remove.png)|![](22/selection-remove.png)|![](16/selection-remove.png)|
 |**selection-union**|![](64/selection-union.png)|![](48/selection-union.png)|![](32/selection-union.png)|![](24/selection-union.png)|![](22/selection-union.png)|![](16/selection-union.png)|
 |**share**|![](64/share.png)|![](48/share.png)|![](32/share.png)|![](24/share.png)|![](22/share.png)|![](16/share.png)|
-|**sleep**|![](64/sleep.png)|![](48/sleep.png)|![](32/sleep.png)|![](24/sleep.png)|![](22/sleep.png)|![](16/sleep.png)|
 |**stock_bookmark**|![](64/stock_bookmark.png)|![](48/stock_bookmark.png)|![](32/stock_bookmark.png)|![](24/stock_bookmark.png)|![](22/stock_bookmark.png)|![](16/stock_bookmark.png)|
 |**stock_edit**|![](64/stock_edit.png)|![](48/stock_edit.png)|![](32/stock_edit.png)|![](24/stock_edit.png)|![](22/stock_edit.png)|![](16/stock_edit.png)|
 |**stock_exit**|![](64/stock_exit.png)|![](48/stock_exit.png)|![](32/stock_exit.png)|![](24/stock_exit.png)|![](22/stock_exit.png)|![](16/stock_exit.png)|
-|**stock_folder-copy**|![](64/stock_folder-copy.png)|![](48/stock_folder-copy.png)|![](32/stock_folder-copy.png)|![](24/stock_folder-copy.png)|![](22/stock_folder-copy.png)|![](16/stock_folder-copy.png)|
+|**stock_folder-copy**| |![](48/stock_folder-copy.png)| |![](24/stock_folder-copy.png)|![](22/stock_folder-copy.png)|![](16/stock_folder-copy.png)|
 |**stock_insert-note**|![](64/stock_insert-note.png)|![](48/stock_insert-note.png)|![](32/stock_insert-note.png)|![](24/stock_insert-note.png)|![](22/stock_insert-note.png)|![](16/stock_insert-note.png)|
-|**stock_mail-compose**|![](64/stock_mail-compose.png)|![](48/stock_mail-compose.png)|![](32/stock_mail-compose.png)|![](24/stock_mail-compose.png)|![](22/stock_mail-compose.png)|![](16/stock_mail-compose.png)|
+|**stock_mail-compose**| | | | | |![](16/stock_mail-compose.png)|
 |**stock_mailto**|![](64/stock_mailto.png)|![](48/stock_mailto.png)|![](32/stock_mailto.png)|![](24/stock_mailto.png)|![](22/stock_mailto.png)|![](16/stock_mailto.png)|
-|**stock_navigator**|![](64/stock_navigator.png)|![](48/stock_navigator.png)|![](32/stock_navigator.png)|![](24/stock_navigator.png)|![](22/stock_navigator.png)|![](16/stock_navigator.png)|
+|**stock_navigator**|![](64/stock_navigator.png)|![](48/stock_navigator.png)|![](32/stock_navigator.png)| |![](22/stock_navigator.png)|![](16/stock_navigator.png)|
 |**stock_new-vcard**|![](64/stock_new-vcard.png)|![](48/stock_new-vcard.png)|![](32/stock_new-vcard.png)|![](24/stock_new-vcard.png)|![](22/stock_new-vcard.png)|![](16/stock_new-vcard.png)|
-|**stock_not**|![](64/stock_not.png)|![](48/stock_not.png)|![](32/stock_not.png)|![](24/stock_not.png)|![](22/stock_not.png)|![](16/stock_not.png)|
+|**stock_not**|![](64/stock_not.png)|![](48/stock_not.png)|![](32/stock_not.png)|![](24/stock_not.png)|![](22/stock_not.png)| |
 |**stock_scores**|![](64/stock_scores.png)|![](48/stock_scores.png)|![](32/stock_scores.png)|![](24/stock_scores.png)|![](22/stock_scores.png)|![](16/stock_scores.png)|
-|**stock_spam**|![](64/stock_spam.png)|![](48/stock_spam.png)|![](32/stock_spam.png)|![](24/stock_spam.png)|![](22/stock_spam.png)|![](16/stock_spam.png)|
-|**stock_text_right**|![](64/stock_text_right.png)|![](48/stock_text_right.png)|![](32/stock_text_right.png)|![](24/stock_text_right.png)|![](22/stock_text_right.png)|![](16/stock_text_right.png)|
-|**stock_text_underlined**|![](64/stock_text_underlined.png)|![](48/stock_text_underlined.png)|![](32/stock_text_underlined.png)|![](24/stock_text_underlined.png)|![](22/stock_text_underlined.png)|![](16/stock_text_underlined.png)|
-|**stock_text_unindent**|![](64/stock_text_unindent.png)|![](48/stock_text_unindent.png)|![](32/stock_text_unindent.png)|![](24/stock_text_unindent.png)|![](22/stock_text_unindent.png)|![](16/stock_text_unindent.png)|
+|**stock_spam**|![](64/stock_spam.png)|![](48/stock_spam.png)|![](32/stock_spam.png)|![](24/stock_spam.png)|![](22/stock_spam.png)| |
+|**stock_text_right**| | |![](32/stock_text_right.png)|![](24/stock_text_right.png)|![](22/stock_text_right.png)|![](16/stock_text_right.png)|
+|**stock_text_underlined**| | |![](32/stock_text_underlined.png)|![](24/stock_text_underlined.png)|![](22/stock_text_underlined.png)|![](16/stock_text_underlined.png)|
+|**stock_text_unindent**| | |![](32/stock_text_unindent.png)|![](24/stock_text_unindent.png)|![](22/stock_text_unindent.png)|![](16/stock_text_unindent.png)|
 |**stock_xfburn-audio-copy**|![](64/stock_xfburn-audio-copy.png)|![](48/stock_xfburn-audio-copy.png)|![](32/stock_xfburn-audio-copy.png)|![](24/stock_xfburn-audio-copy.png)|![](22/stock_xfburn-audio-copy.png)|![](16/stock_xfburn-audio-copy.png)|
 |**stock_xfburn-import-session**|![](64/stock_xfburn-import-session.png)|![](48/stock_xfburn-import-session.png)|![](32/stock_xfburn-import-session.png)|![](24/stock_xfburn-import-session.png)|![](22/stock_xfburn-import-session.png)|![](16/stock_xfburn-import-session.png)|
-|**stock_zoom-page**|![](64/stock_zoom-page.png)|![](48/stock_zoom-page.png)|![](32/stock_zoom-page.png)|![](24/stock_zoom-page.png)|![](22/stock_zoom-page.png)|![](16/stock_zoom-page.png)|
 |**stroke-to-path**|![](64/stroke-to-path.png)|![](48/stroke-to-path.png)|![](32/stroke-to-path.png)|![](24/stroke-to-path.png)|![](22/stroke-to-path.png)|![](16/stroke-to-path.png)|
 |**system-devices**|![](64/system-devices.png)|![](48/system-devices.png)|![](32/system-devices.png)|![](24/system-devices.png)|![](22/system-devices.png)|![](16/system-devices.png)|
 |**system-lock-screen**|![](64/system-lock-screen.png)|![](48/system-lock-screen.png)|![](32/system-lock-screen.png)|![](24/system-lock-screen.png)|![](22/system-lock-screen.png)|![](16/system-lock-screen.png)|
@@ -279,7 +274,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**tag**|![](64/tag.png)|![](48/tag.png)|![](32/tag.png)|![](24/tag.png)|![](22/tag.png)|![](16/tag.png)|
 |**tag-new**|![](64/tag-new.png)|![](48/tag-new.png)|![](32/tag-new.png)|![](24/tag-new.png)|![](22/tag-new.png)|![](16/tag-new.png)|
 |**text-edit**|![](64/text-edit.png)|![](48/text-edit.png)|![](32/text-edit.png)|![](24/text-edit.png)|![](22/text-edit.png)|![](16/text-edit.png)|
-|**text_italic**|![](64/text_italic.png)|![](48/text_italic.png)|![](32/text_italic.png)|![](24/text_italic.png)|![](22/text_italic.png)|![](16/text_italic.png)|
+|**text_italic**| | |![](32/text_italic.png)|![](24/text_italic.png)|![](22/text_italic.png)|![](16/text_italic.png)|
 |**tool-measure**|![](64/tool-measure.png)|![](48/tool-measure.png)|![](32/tool-measure.png)|![](24/tool-measure.png)|![](22/tool-measure.png)|![](16/tool-measure.png)|
 |**tool-node-editor**|![](64/tool-node-editor.png)|![](48/tool-node-editor.png)|![](32/tool-node-editor.png)|![](24/tool-node-editor.png)|![](22/tool-node-editor.png)|![](16/tool-node-editor.png)|
 |**tools-check-spelling**|![](64/tools-check-spelling.png)|![](48/tools-check-spelling.png)|![](32/tools-check-spelling.png)|![](24/tools-check-spelling.png)|![](22/tools-check-spelling.png)|![](16/tools-check-spelling.png)|
@@ -307,8 +302,6 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**view-split-top-bottom**|![](64/view-split-top-bottom.png)|![](48/view-split-top-bottom.png)|![](32/view-split-top-bottom.png)|![](24/view-split-top-bottom.png)|![](22/view-split-top-bottom.png)|![](16/view-split-top-bottom.png)|
 |**view-window-new**|![](64/view-window-new.png)|![](48/view-window-new.png)|![](32/view-window-new.png)|![](24/view-window-new.png)|![](22/view-window-new.png)|![](16/view-window-new.png)|
 |**view-wrapped-symbolic**|![](64/view-wrapped-symbolic.png)|![](48/view-wrapped-symbolic.png)|![](32/view-wrapped-symbolic.png)|![](24/view-wrapped-symbolic.png)|![](22/view-wrapped-symbolic.png)|![](16/view-wrapped-symbolic.png)|
-|**viewmag1**|![](64/viewmag1.png)|![](48/viewmag1.png)|![](32/viewmag1.png)|![](24/viewmag1.png)|![](22/viewmag1.png)|![](16/viewmag1.png)|
-|**viewmagfit**|![](64/viewmagfit.png)|![](48/viewmagfit.png)|![](32/viewmagfit.png)|![](24/viewmagfit.png)|![](22/viewmagfit.png)|![](16/viewmagfit.png)|
 |**visualization**|![](64/visualization.png)|![](48/visualization.png)|![](32/visualization.png)|![](24/visualization.png)|![](22/visualization.png)|![](16/visualization.png)|
 |**vmware-disabled**|![](64/vmware-disabled.png)|![](48/vmware-disabled.png)|![](32/vmware-disabled.png)|![](24/vmware-disabled.png)|![](22/vmware-disabled.png)|![](16/vmware-disabled.png)|
 |**window-close**|![](64/window-close.png)|![](48/window-close.png)|![](32/window-close.png)|![](24/window-close.png)|![](22/window-close.png)|![](16/window-close.png)|

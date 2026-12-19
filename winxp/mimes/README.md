@@ -33,7 +33,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**application-vnd.scribus**|![](64/application-vnd.scribus.png)|![](48/application-vnd.scribus.png)|![](32/application-vnd.scribus.png)|![](24/application-vnd.scribus.png)|![](22/application-vnd.scribus.png)|![](16/application-vnd.scribus.png)|
 |**application-x-001**|![](64/application-x-001.png)|![](48/application-x-001.png)|![](32/application-x-001.png)|![](24/application-x-001.png)|![](22/application-x-001.png)|![](16/application-x-001.png)|
 |**application-x-7z**|![](64/application-x-7z.png)|![](48/application-x-7z.png)|![](32/application-x-7z.png)|![](24/application-x-7z.png)|![](22/application-x-7z.png)|![](16/application-x-7z.png)|
-|**application-x-7zip**|![](64/application-x-7zip.png)|![](48/application-x-7zip.png)|![](32/application-x-7zip.png)|![](24/application-x-7zip.png)|![](22/application-x-7zip.png)|![](16/application-x-7zip.png)|
+|**application-x-7zip**| |![](48/application-x-7zip.png)|![](32/application-x-7zip.png)|![](24/application-x-7zip.png)|![](22/application-x-7zip.png)| |
 |**application-x-abiword**|![](64/application-x-abiword.png)|![](48/application-x-abiword.png)|![](32/application-x-abiword.png)|![](24/application-x-abiword.png)|![](22/application-x-abiword.png)|![](16/application-x-abiword.png)|
 |**application-x-alpm-package**|![](64/application-x-alpm-package.png)|![](48/application-x-alpm-package.png)|![](32/application-x-alpm-package.png)|![](24/application-x-alpm-package.png)|![](22/application-x-alpm-package.png)|![](16/application-x-alpm-package.png)|
 |**application-x-apfs**|![](64/application-x-apfs.png)|![](48/application-x-apfs.png)|![](32/application-x-apfs.png)|![](24/application-x-apfs.png)|![](22/application-x-apfs.png)|![](16/application-x-apfs.png)|
@@ -46,10 +46,9 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**application-x-bzip2**|![](64/application-x-bzip2.png)|![](48/application-x-bzip2.png)|![](32/application-x-bzip2.png)|![](24/application-x-bzip2.png)|![](22/application-x-bzip2.png)|![](16/application-x-bzip2.png)|
 |**application-x-cab**|![](64/application-x-cab.png)|![](48/application-x-cab.png)|![](32/application-x-cab.png)|![](24/application-x-cab.png)|![](22/application-x-cab.png)|![](16/application-x-cab.png)|
 |**application-x-cd-image**|![](64/application-x-cd-image.png)|![](48/application-x-cd-image.png)|![](32/application-x-cd-image.png)|![](24/application-x-cd-image.png)|![](22/application-x-cd-image.png)|![](16/application-x-cd-image.png)|
-|**application-x-class-file**|![](64/application-x-class-file.png)|![](48/application-x-class-file.png)|![](32/application-x-class-file.png)|![](24/application-x-class-file.png)|![](22/application-x-class-file.png)|![](16/application-x-class-file.png)|
-|**application-x-compress**|![](64/application-x-compress.png)|![](48/application-x-compress.png)|![](32/application-x-compress.png)|![](24/application-x-compress.png)|![](22/application-x-compress.png)|![](16/application-x-compress.png)|
+|**application-x-compress**| | |![](32/application-x-compress.png)|![](24/application-x-compress.png)|![](22/application-x-compress.png)| |
 |**application-x-cpio**|![](64/application-x-cpio.png)|![](48/application-x-cpio.png)|![](32/application-x-cpio.png)|![](24/application-x-cpio.png)|![](22/application-x-cpio.png)|![](16/application-x-cpio.png)|
-|**application-x-csproj**|![](64/application-x-csproj.png)|![](48/application-x-csproj.png)|![](32/application-x-csproj.png)|![](24/application-x-csproj.png)|![](22/application-x-csproj.png)|![](16/application-x-csproj.png)|
+|**application-x-csproj**| |![](48/application-x-csproj.png)| |![](24/application-x-csproj.png)| | |
 |**application-x-dmg**|![](64/application-x-dmg.png)|![](48/application-x-dmg.png)|![](32/application-x-dmg.png)|![](24/application-x-dmg.png)|![](22/application-x-dmg.png)|![](16/application-x-dmg.png)|
 |**application-x-esd**|![](64/application-x-esd.png)|![](48/application-x-esd.png)|![](32/application-x-esd.png)|![](24/application-x-esd.png)|![](22/application-x-esd.png)|![](16/application-x-esd.png)|
 |**application-x-executable**|![](64/application-x-executable.png)|![](48/application-x-executable.png)|![](32/application-x-executable.png)|![](24/application-x-executable.png)|![](22/application-x-executable.png)|![](16/application-x-executable.png)|
@@ -75,7 +74,6 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**application-x-mswinurl**|![](64/application-x-mswinurl.png)|![](48/application-x-mswinurl.png)|![](32/application-x-mswinurl.png)|![](24/application-x-mswinurl.png)|![](22/application-x-mswinurl.png)|![](16/application-x-mswinurl.png)|
 |**application-x-nes-rom**|![](64/application-x-nes-rom.png)|![](48/application-x-nes-rom.png)|![](32/application-x-nes-rom.png)|![](24/application-x-nes-rom.png)|![](22/application-x-nes-rom.png)|![](16/application-x-nes-rom.png)|
 |**application-x-ntfs**|![](64/application-x-ntfs.png)|![](48/application-x-ntfs.png)|![](32/application-x-ntfs.png)|![](24/application-x-ntfs.png)|![](22/application-x-ntfs.png)|![](16/application-x-ntfs.png)|
-|**application-x-ole-storage**|![](64/application-x-ole-storage.png)|![](48/application-x-ole-storage.png)|![](32/application-x-ole-storage.png)|![](24/application-x-ole-storage.png)|![](22/application-x-ole-storage.png)|![](16/application-x-ole-storage.png)|
 |**application-x-openvpn-profile**|![](64/application-x-openvpn-profile.png)|![](48/application-x-openvpn-profile.png)|![](32/application-x-openvpn-profile.png)|![](24/application-x-openvpn-profile.png)|![](22/application-x-openvpn-profile.png)|![](16/application-x-openvpn-profile.png)|
 |**application-x-partial-download**|![](64/application-x-partial-download.png)|![](48/application-x-partial-download.png)|![](32/application-x-partial-download.png)|![](24/application-x-partial-download.png)|![](22/application-x-partial-download.png)|![](16/application-x-partial-download.png)|
 |**application-x-perl**|![](64/application-x-perl.png)|![](48/application-x-perl.png)|![](32/application-x-perl.png)|![](24/application-x-perl.png)|![](22/application-x-perl.png)|![](16/application-x-perl.png)|
@@ -88,7 +86,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**application-x-ruby**|![](64/application-x-ruby.png)|![](48/application-x-ruby.png)|![](32/application-x-ruby.png)|![](24/application-x-ruby.png)|![](22/application-x-ruby.png)|![](16/application-x-ruby.png)|
 |**application-x-sharedlib**|![](64/application-x-sharedlib.png)|![](48/application-x-sharedlib.png)|![](32/application-x-sharedlib.png)|![](24/application-x-sharedlib.png)|![](22/application-x-sharedlib.png)|![](16/application-x-sharedlib.png)|
 |**application-x-shockwave-flash**|![](64/application-x-shockwave-flash.png)|![](48/application-x-shockwave-flash.png)|![](32/application-x-shockwave-flash.png)|![](24/application-x-shockwave-flash.png)|![](22/application-x-shockwave-flash.png)|![](16/application-x-shockwave-flash.png)|
-|**application-x-sln**|![](64/application-x-sln.png)|![](48/application-x-sln.png)|![](32/application-x-sln.png)|![](24/application-x-sln.png)|![](22/application-x-sln.png)|![](16/application-x-sln.png)|
+|**application-x-sln**|![](64/application-x-sln.png)|![](48/application-x-sln.png)| |![](24/application-x-sln.png)|![](22/application-x-sln.png)| |
 |**application-x-sqlite2**|![](64/application-x-sqlite2.png)|![](48/application-x-sqlite2.png)|![](32/application-x-sqlite2.png)|![](24/application-x-sqlite2.png)|![](22/application-x-sqlite2.png)|![](16/application-x-sqlite2.png)|
 |**application-x-sqlite3**|![](64/application-x-sqlite3.png)|![](48/application-x-sqlite3.png)|![](32/application-x-sqlite3.png)|![](24/application-x-sqlite3.png)|![](22/application-x-sqlite3.png)|![](16/application-x-sqlite3.png)|
 |**application-x-squashfs**|![](64/application-x-squashfs.png)|![](48/application-x-squashfs.png)|![](32/application-x-squashfs.png)|![](24/application-x-squashfs.png)|![](22/application-x-squashfs.png)|![](16/application-x-squashfs.png)|
@@ -111,7 +109,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**application-x-z**|![](64/application-x-z.png)|![](48/application-x-z.png)|![](32/application-x-z.png)|![](24/application-x-z.png)|![](22/application-x-z.png)|![](16/application-x-z.png)|
 |**application-x-zip**|![](64/application-x-zip.png)|![](48/application-x-zip.png)|![](32/application-x-zip.png)|![](24/application-x-zip.png)|![](22/application-x-zip.png)|![](16/application-x-zip.png)|
 |**application-x-zst**|![](64/application-x-zst.png)|![](48/application-x-zst.png)|![](32/application-x-zst.png)|![](24/application-x-zst.png)|![](22/application-x-zst.png)|![](16/application-x-zst.png)|
-|**ascii**|![](64/ascii.png)|![](48/ascii.png)|![](32/ascii.png)|![](24/ascii.png)|![](22/ascii.png)|![](16/ascii.png)|
+|**ascii**| | | |![](24/ascii.png)|![](22/ascii.png)|![](16/ascii.png)|
 |**audio-aac**|![](64/audio-aac.png)|![](48/audio-aac.png)|![](32/audio-aac.png)|![](24/audio-aac.png)|![](22/audio-aac.png)|![](16/audio-aac.png)|
 |**audio-flac**|![](64/audio-flac.png)|![](48/audio-flac.png)|![](32/audio-flac.png)|![](24/audio-flac.png)|![](22/audio-flac.png)|![](16/audio-flac.png)|
 |**audio-midi**|![](64/audio-midi.png)|![](48/audio-midi.png)|![](32/audio-midi.png)|![](24/audio-midi.png)|![](22/audio-midi.png)|![](16/audio-midi.png)|
@@ -126,23 +124,18 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**audio-x-wav**|![](64/audio-x-wav.png)|![](48/audio-x-wav.png)|![](32/audio-x-wav.png)|![](24/audio-x-wav.png)|![](22/audio-x-wav.png)|![](16/audio-x-wav.png)|
 |**audio-x-xm**|![](64/audio-x-xm.png)|![](48/audio-x-xm.png)|![](32/audio-x-xm.png)|![](24/audio-x-xm.png)|![](22/audio-x-xm.png)|![](16/audio-x-xm.png)|
 |**authors**|![](64/authors.png)|![](48/authors.png)|![](32/authors.png)|![](24/authors.png)|![](22/authors.png)|![](16/authors.png)|
-|**binary**|![](64/binary.png)|![](48/binary.png)|![](32/binary.png)|![](24/binary.png)|![](22/binary.png)|![](16/binary.png)|
-|**contents2**|![](64/contents2.png)|![](48/contents2.png)|![](32/contents2.png)|![](24/contents2.png)|![](22/contents2.png)|![](16/contents2.png)|
+|**binary**| | | | | |![](16/binary.png)|
+|**contents2**| | |![](32/contents2.png)|![](24/contents2.png)|![](22/contents2.png)|![](16/contents2.png)|
 |**empty**|![](64/empty.png)|![](48/empty.png)|![](32/empty.png)|![](24/empty.png)|![](22/empty.png)|![](16/empty.png)|
 |**encrypted**|![](64/encrypted.png)|![](48/encrypted.png)|![](32/encrypted.png)|![](24/encrypted.png)|![](22/encrypted.png)|![](16/encrypted.png)|
-|**exec**|![](64/exec.png)|![](48/exec.png)|![](32/exec.png)|![](24/exec.png)|![](22/exec.png)|![](16/exec.png)|
+|**exec**| | | | | |![](16/exec.png)|
 |**extension**|![](64/extension.png)|![](48/extension.png)|![](32/extension.png)|![](24/extension.png)|![](22/extension.png)|![](16/extension.png)|
 |**font-otf**|![](64/font-otf.png)|![](48/font-otf.png)|![](32/font-otf.png)|![](24/font-otf.png)|![](22/font-otf.png)|![](16/font-otf.png)|
 |**font-ttf**|![](64/font-ttf.png)|![](48/font-ttf.png)|![](32/font-ttf.png)|![](24/font-ttf.png)|![](22/font-ttf.png)|![](16/font-ttf.png)|
 |**font-x-generic**|![](64/font-x-generic.png)|![](48/font-x-generic.png)|![](32/font-x-generic.png)|![](24/font-x-generic.png)|![](22/font-x-generic.png)|![](16/font-x-generic.png)|
-|**gnome-fs-executable**|![](64/gnome-fs-executable.png)|![](48/gnome-fs-executable.png)|![](32/gnome-fs-executable.png)|![](24/gnome-fs-executable.png)|![](22/gnome-fs-executable.png)|![](16/gnome-fs-executable.png)|
-|**gnome-mime-application-x-class-file**|![](64/gnome-mime-application-x-class-file.png)|![](48/gnome-mime-application-x-class-file.png)|![](32/gnome-mime-application-x-class-file.png)|![](24/gnome-mime-application-x-class-file.png)|![](22/gnome-mime-application-x-class-file.png)|![](16/gnome-mime-application-x-class-file.png)|
-|**gnome-mime-application-x-executable**|![](64/gnome-mime-application-x-executable.png)|![](48/gnome-mime-application-x-executable.png)|![](32/gnome-mime-application-x-executable.png)|![](24/gnome-mime-application-x-executable.png)|![](22/gnome-mime-application-x-executable.png)|![](16/gnome-mime-application-x-executable.png)|
-|**gnome-mime-text-x-credits**|![](64/gnome-mime-text-x-credits.png)|![](48/gnome-mime-text-x-credits.png)|![](32/gnome-mime-text-x-credits.png)|![](24/gnome-mime-text-x-credits.png)|![](22/gnome-mime-text-x-credits.png)|![](16/gnome-mime-text-x-credits.png)|
-|**gnome-mime-text-x-csharp**|![](64/gnome-mime-text-x-csharp.png)|![](48/gnome-mime-text-x-csharp.png)|![](32/gnome-mime-text-x-csharp.png)|![](24/gnome-mime-text-x-csharp.png)|![](22/gnome-mime-text-x-csharp.png)|![](16/gnome-mime-text-x-csharp.png)|
-|**gnome-mime-text-x-java**|![](64/gnome-mime-text-x-java.png)|![](48/gnome-mime-text-x-java.png)|![](32/gnome-mime-text-x-java.png)|![](24/gnome-mime-text-x-java.png)|![](22/gnome-mime-text-x-java.png)|![](16/gnome-mime-text-x-java.png)|
-|**gnome-mime-text-x-java-source**|![](64/gnome-mime-text-x-java-source.png)|![](48/gnome-mime-text-x-java-source.png)|![](32/gnome-mime-text-x-java-source.png)|![](24/gnome-mime-text-x-java-source.png)|![](22/gnome-mime-text-x-java-source.png)|![](16/gnome-mime-text-x-java-source.png)|
-|**gnome-mime-text-x-vcard**|![](64/gnome-mime-text-x-vcard.png)|![](48/gnome-mime-text-x-vcard.png)|![](32/gnome-mime-text-x-vcard.png)|![](24/gnome-mime-text-x-vcard.png)|![](22/gnome-mime-text-x-vcard.png)|![](16/gnome-mime-text-x-vcard.png)|
+|**gnome-fs-executable**| | | | | |![](16/gnome-fs-executable.png)|
+|**gnome-mime-application-x-executable**| | | | | |![](16/gnome-mime-application-x-executable.png)|
+|**gnome-mime-text-x-vcard**| | |![](32/gnome-mime-text-x-vcard.png)|![](24/gnome-mime-text-x-vcard.png)|![](22/gnome-mime-text-x-vcard.png)|![](16/gnome-mime-text-x-vcard.png)|
 |**gtk-file**|![](64/gtk-file.png)|![](48/gtk-file.png)|![](32/gtk-file.png)|![](24/gtk-file.png)|![](22/gtk-file.png)|![](16/gtk-file.png)|
 |**image**|![](64/image.png)|![](48/image.png)|![](32/image.png)|![](24/image.png)|![](22/image.png)|![](16/image.png)|
 |**image-bmp**|![](64/image-bmp.png)|![](48/image-bmp.png)|![](32/image-bmp.png)|![](24/image-bmp.png)|![](22/image-bmp.png)|![](16/image-bmp.png)|
@@ -160,25 +153,25 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**inode-symlink**|![](64/inode-symlink.png)|![](48/inode-symlink.png)|![](32/inode-symlink.png)|![](24/inode-symlink.png)|![](22/inode-symlink.png)|![](16/inode-symlink.png)|
 |**inode-x-generic**|![](64/inode-x-generic.png)|![](48/inode-x-generic.png)|![](32/inode-x-generic.png)|![](24/inode-x-generic.png)|![](22/inode-x-generic.png)|![](16/inode-x-generic.png)|
 |**libreoffice-database**|![](64/libreoffice-database.png)|![](48/libreoffice-database.png)|![](32/libreoffice-database.png)|![](24/libreoffice-database.png)|![](22/libreoffice-database.png)|![](16/libreoffice-database.png)|
-|**libreoffice-oasis-database**|![](64/libreoffice-oasis-database.png)|![](48/libreoffice-oasis-database.png)|![](32/libreoffice-oasis-database.png)|![](24/libreoffice-oasis-database.png)|![](22/libreoffice-oasis-database.png)|![](16/libreoffice-oasis-database.png)|
+|**libreoffice-oasis-database**|![](64/libreoffice-oasis-database.png)|![](48/libreoffice-oasis-database.png)|![](32/libreoffice-oasis-database.png)|![](24/libreoffice-oasis-database.png)| |![](16/libreoffice-oasis-database.png)|
 |**message**|![](64/message.png)|![](48/message.png)|![](32/message.png)|![](24/message.png)|![](22/message.png)|![](16/message.png)|
 |**model-x-generic**|![](64/model-x-generic.png)|![](48/model-x-generic.png)|![](32/model-x-generic.png)|![](24/model-x-generic.png)|![](22/model-x-generic.png)|![](16/model-x-generic.png)|
 |**office-contact**|![](64/office-contact.png)|![](48/office-contact.png)|![](32/office-contact.png)|![](24/office-contact.png)|![](22/office-contact.png)|![](16/office-contact.png)|
 |**package-x-generic**|![](64/package-x-generic.png)|![](48/package-x-generic.png)|![](32/package-x-generic.png)|![](24/package-x-generic.png)|![](22/package-x-generic.png)|![](16/package-x-generic.png)|
 |**phatch-actionlist**|![](64/phatch-actionlist.png)|![](48/phatch-actionlist.png)|![](32/phatch-actionlist.png)|![](24/phatch-actionlist.png)|![](22/phatch-actionlist.png)|![](16/phatch-actionlist.png)|
 |**plan**|![](64/plan.png)|![](48/plan.png)|![](32/plan.png)|![](24/plan.png)|![](22/plan.png)|![](16/plan.png)|
-|**stock_addressbook**|![](64/stock_addressbook.png)|![](48/stock_addressbook.png)|![](32/stock_addressbook.png)|![](24/stock_addressbook.png)|![](22/stock_addressbook.png)|![](16/stock_addressbook.png)|
-|**text-directory**|![](64/text-directory.png)|![](48/text-directory.png)|![](32/text-directory.png)|![](24/text-directory.png)|![](22/text-directory.png)|![](16/text-directory.png)|
+|**stock_addressbook**| | |![](32/stock_addressbook.png)|![](24/stock_addressbook.png)|![](22/stock_addressbook.png)|![](16/stock_addressbook.png)|
+|**text-directory**|![](64/text-directory.png)|![](48/text-directory.png)|![](32/text-directory.png)|![](24/text-directory.png)| |![](16/text-directory.png)|
 |**text-html**|![](64/text-html.png)|![](48/text-html.png)|![](32/text-html.png)|![](24/text-html.png)|![](22/text-html.png)|![](16/text-html.png)|
 |**text-rtf**|![](64/text-rtf.png)|![](48/text-rtf.png)|![](32/text-rtf.png)|![](24/text-rtf.png)|![](22/text-rtf.png)|![](16/text-rtf.png)|
 |**text-tcl**|![](64/text-tcl.png)|![](48/text-tcl.png)|![](32/text-tcl.png)|![](24/text-tcl.png)|![](22/text-tcl.png)|![](16/text-tcl.png)|
 |**text-vcard**|![](64/text-vcard.png)|![](48/text-vcard.png)|![](32/text-vcard.png)|![](24/text-vcard.png)|![](22/text-vcard.png)|![](16/text-vcard.png)|
-|**text-x-authors**|![](64/text-x-authors.png)|![](48/text-x-authors.png)|![](32/text-x-authors.png)|![](24/text-x-authors.png)|![](22/text-x-authors.png)|![](16/text-x-authors.png)|
+|**text-x-authors**| |![](48/text-x-authors.png)|![](32/text-x-authors.png)|![](24/text-x-authors.png)| |![](16/text-x-authors.png)|
 |**text-x-bibtex**|![](64/text-x-bibtex.png)|![](48/text-x-bibtex.png)|![](32/text-x-bibtex.png)|![](24/text-x-bibtex.png)|![](22/text-x-bibtex.png)|![](16/text-x-bibtex.png)|
 |**text-x-c++hdr**|![](64/text-x-c++hdr.png)|![](48/text-x-c++hdr.png)|![](32/text-x-c++hdr.png)|![](24/text-x-c++hdr.png)|![](22/text-x-c++hdr.png)|![](16/text-x-c++hdr.png)|
 |**text-x-c++src**|![](64/text-x-c++src.png)|![](48/text-x-c++src.png)|![](32/text-x-c++src.png)|![](24/text-x-c++src.png)|![](22/text-x-c++src.png)|![](16/text-x-c++src.png)|
 |**text-x-common-lisp**|![](64/text-x-common-lisp.png)|![](48/text-x-common-lisp.png)|![](32/text-x-common-lisp.png)|![](24/text-x-common-lisp.png)|![](22/text-x-common-lisp.png)|![](16/text-x-common-lisp.png)|
-|**text-x-credits**|![](64/text-x-credits.png)|![](48/text-x-credits.png)|![](32/text-x-credits.png)|![](24/text-x-credits.png)|![](22/text-x-credits.png)|![](16/text-x-credits.png)|
+|**text-x-credits**| |![](48/text-x-credits.png)|![](32/text-x-credits.png)|![](24/text-x-credits.png)| | |
 |**text-x-csharp**|![](64/text-x-csharp.png)|![](48/text-x-csharp.png)|![](32/text-x-csharp.png)|![](24/text-x-csharp.png)|![](22/text-x-csharp.png)|![](16/text-x-csharp.png)|
 |**text-x-csrc**|![](64/text-x-csrc.png)|![](48/text-x-csrc.png)|![](32/text-x-csrc.png)|![](24/text-x-csrc.png)|![](22/text-x-csrc.png)|![](16/text-x-csrc.png)|
 |**text-x-css**|![](64/text-x-css.png)|![](48/text-x-css.png)|![](32/text-x-css.png)|![](24/text-x-css.png)|![](22/text-x-css.png)|![](16/text-x-css.png)|

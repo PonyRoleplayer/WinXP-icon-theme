@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>OE Preview Pane</title>
+<defs>
+<linearGradient id="grad-1" gradientUnits="userSpaceOnUse" x1="215.9" y1="467.4" x2="1004.3" y2="426"><stop offset="0" stop-color="#037ee2"/><stop offset="0.25" stop-color="#037ee3"/><stop offset="0.3125" stop-color="#007fe3"/><stop offset="0.3438" stop-color="#007fe3"/><stop offset="0.375" stop-color="#077fe3"/><stop offset="0.5" stop-color="#077fe4"/><stop offset="0.5312" stop-color="#0280e4"/><stop offset="0.7188" stop-color="#0280e5"/><stop offset="0.75" stop-color="#0081e5"/><stop offset="0.7812" stop-color="#0681e5"/><stop offset="1" stop-color="#0681e5"/></linearGradient>
+<linearGradient id="grad-2" gradientUnits="userSpaceOnUse" x1="537" y1="320.2" x2="833.5" y2="743.6"><stop offset="0" stop-color="#fff"/><stop offset="0.125" stop-color="#fcfdff"/><stop offset="0.3438" stop-color="#e8f4fe"/><stop offset="0.7812" stop-color="#b5dcfe"/><stop offset="0.9375" stop-color="#acd7fe"/><stop offset="1" stop-color="#aad7fe"/></linearGradient>
+<linearGradient id="grad-3" gradientUnits="userSpaceOnUse" x1="677.4" y1="236.3" x2="1009.2" y2="710.3"><stop offset="0" stop-color="#fff"/><stop offset="0.125" stop-color="#fcfdff"/><stop offset="0.3438" stop-color="#e8f4fe"/><stop offset="0.7812" stop-color="#b5dcfe"/><stop offset="0.9375" stop-color="#acd7fe"/><stop offset="1" stop-color="#aad7fe"/></linearGradient>
+</defs>
+<g><title>Rounded Rectangle 1</title><path d="m79 109h860c27.6 0 50 22.4 50 50v747h-960v-747c0-27.6 22.4-50 50-50z" fill="#0268cc"/></g>
+<g><title>Rectangle 1 copy</title><path d="m69 189h876v632h-876v-632z" fill="url(#grad-1)"/></g>
+<g><title>Rectangle 1</title><path d="m69 232h876v632h-876v-632z" fill="url(#grad-2)"/></g>
+<g><title>Rectangle 1 copy 2</title><path d="m69 232h876v316h-876v-316z" fill="url(#grad-3)"/></g>
+<g><title>Rectangle 3 copy</title><path d="m150.5 317c-.8 12.7-.4 26.3-.7 39.5 30.1 2 61.9 1 92.7 1h152 470c1.6-12.6 1.2-26.9 .7-40l-714.7-.5zm0 84c-.8 12.7-.4 26.3-.7 39.5 24.9 1.6 51.2 1 76.7 1h119 368 151c1.6-12.6 1.2-26.9 .7-40l-714.7-.5z" fill="#989898" fill-rule="evenodd"/></g>
+<g><title>Rectangle 3 copy 2</title><path d="m150.5 653c-.9 13-.8 27.4 0 40.5h714c1.6-12.6 1.2-26.9 .7-40l-714.7-.5zm0 84c-.9 13-.8 27.4 0 40.5h714c1.6-12.6 1.2-26.9 .7-40l-714.7-.5z" fill="#999" fill-rule="evenodd"/></g>
+<g><title>Rectangle 2</title><path d="m950 525v46h-882v-46h882z" fill="#0268cc"/></g>
+</svg>
