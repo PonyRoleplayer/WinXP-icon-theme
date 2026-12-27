@@ -25,6 +25,8 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**bookmark-new**|![](64/bookmark-new.png)|![](48/bookmark-new.png)|![](32/bookmark-new.png)|![](24/bookmark-new.png)|![](22/bookmark-new.png)|![](16/bookmark-new.png)|
 |**call-start**|![](64/call-start.png)|![](48/call-start.png)|![](32/call-start.png)|![](24/call-start.png)|![](22/call-start.png)|![](16/call-start.png)|
 |**call-stop**|![](64/call-stop.png)|![](48/call-stop.png)|![](32/call-stop.png)|![](24/call-stop.png)|![](22/call-stop.png)|![](16/call-stop.png)|
+|**cinnamon-screenshot-selection-symbolic**|![](64/cinnamon-screenshot-selection-symbolic.png)|![](48/cinnamon-screenshot-selection-symbolic.png)|![](32/cinnamon-screenshot-selection-symbolic.png)|![](24/cinnamon-screenshot-selection-symbolic.png)|![](22/cinnamon-screenshot-selection-symbolic.png)|![](16/cinnamon-screenshot-selection-symbolic.png)|
+|**cinnamon-screenshot-window-symbolic**|![](64/cinnamon-screenshot-window-symbolic.png)|![](48/cinnamon-screenshot-window-symbolic.png)|![](32/cinnamon-screenshot-window-symbolic.png)|![](24/cinnamon-screenshot-window-symbolic.png)|![](22/cinnamon-screenshot-window-symbolic.png)|![](16/cinnamon-screenshot-window-symbolic.png)|
 |**color-picker**|![](64/color-picker.png)|![](48/color-picker.png)|![](32/color-picker.png)|![](24/color-picker.png)|![](22/color-picker.png)|![](16/color-picker.png)|
 |**color-select**|![](64/color-select.png)|![](48/color-select.png)|![](32/color-select.png)|![](24/color-select.png)|![](22/color-select.png)|![](16/color-select.png)|
 |**configure**|![](64/configure.png)|![](48/configure.png)|![](32/configure.png)|![](24/configure.png)|![](22/configure.png)| |
@@ -53,7 +55,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**document-send**|![](64/document-send.png)|![](48/document-send.png)|![](32/document-send.png)|![](24/document-send.png)|![](22/document-send.png)|![](16/document-send.png)|
 |**download**|![](64/download.png)|![](48/download.png)|![](32/download.png)|![](24/download.png)|![](22/download.png)|![](16/download.png)|
 |**draw-cuboid**|![](64/draw-cuboid.png)|![](48/draw-cuboid.png)|![](32/draw-cuboid.png)|![](24/draw-cuboid.png)|![](22/draw-cuboid.png)|![](16/draw-cuboid.png)|
-|**draw-elipse**|![](64/draw-elipse.png)|![](48/draw-elipse.png)|![](32/draw-elipse.png)|![](24/draw-elipse.png)|![](22/draw-elipse.png)|![](16/draw-elipse.png)|
+|**draw-ellipse**|![](64/draw-ellipse.png)|![](48/draw-ellipse.png)|![](32/draw-ellipse.png)|![](24/draw-ellipse.png)|![](22/draw-ellipse.png)|![](16/draw-ellipse.png)|
 |**draw-eraser**|![](64/draw-eraser.png)|![](48/draw-eraser.png)|![](32/draw-eraser.png)|![](24/draw-eraser.png)|![](22/draw-eraser.png)|![](16/draw-eraser.png)|
 |**draw-freehand**|![](64/draw-freehand.png)|![](48/draw-freehand.png)|![](32/draw-freehand.png)|![](24/draw-freehand.png)|![](22/draw-freehand.png)|![](16/draw-freehand.png)|
 |**draw-path**|![](64/draw-path.png)|![](48/draw-path.png)|![](32/draw-path.png)|![](24/draw-path.png)|![](22/draw-path.png)|![](16/draw-path.png)|
@@ -190,9 +192,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**node-join-segment**|![](64/node-join-segment.png)|![](48/node-join-segment.png)|![](32/node-join-segment.png)|![](24/node-join-segment.png)|![](22/node-join-segment.png)|![](16/node-join-segment.png)|
 |**node-line**|![](64/node-line.png)|![](48/node-line.png)|![](32/node-line.png)|![](24/node-line.png)|![](22/node-line.png)|![](16/node-line.png)|
 |**node-smooth**|![](64/node-smooth.png)|![](48/node-smooth.png)|![](32/node-smooth.png)|![](24/node-smooth.png)|![](22/node-smooth.png)|![](16/node-smooth.png)|
-|**node-symmectric**|![](64/node-symmectric.png)|![](48/node-symmectric.png)|![](32/node-symmectric.png)|![](24/node-symmectric.png)|![](22/node-symmectric.png)|![](16/node-symmectric.png)|
 |**node-symmetric**|![](64/node-symmetric.png)|![](48/node-symmetric.png)|![](32/node-symmetric.png)|![](24/node-symmetric.png)|![](22/node-symmetric.png)|![](16/node-symmetric.png)|
-|**node-to-curve**|![](64/node-to-curve.png)|![](48/node-to-curve.png)|![](32/node-to-curve.png)|![](24/node-to-curve.png)|![](22/node-to-curve.png)|![](16/node-to-curve.png)|
 |**object-flip-horizontal**|![](64/object-flip-horizontal.png)|![](48/object-flip-horizontal.png)|![](32/object-flip-horizontal.png)|![](24/object-flip-horizontal.png)|![](22/object-flip-horizontal.png)|![](16/object-flip-horizontal.png)|
 |**object-flip-horizontal-symbolic.symbolic**|![](64/object-flip-horizontal-symbolic.symbolic.png)|![](48/object-flip-horizontal-symbolic.symbolic.png)|![](32/object-flip-horizontal-symbolic.symbolic.png)|![](24/object-flip-horizontal-symbolic.symbolic.png)|![](22/object-flip-horizontal-symbolic.symbolic.png)|![](16/object-flip-horizontal-symbolic.symbolic.png)|
 |**object-flip-vertical**|![](64/object-flip-vertical.png)|![](48/object-flip-vertical.png)|![](32/object-flip-vertical.png)|![](24/object-flip-vertical.png)|![](22/object-flip-vertical.png)|![](16/object-flip-vertical.png)|
@@ -301,6 +301,7 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**view-sort-descending**|![](64/view-sort-descending.png)|![](48/view-sort-descending.png)|![](32/view-sort-descending.png)|![](24/view-sort-descending.png)|![](22/view-sort-descending.png)|![](16/view-sort-descending.png)|
 |**view-split-top-bottom**|![](64/view-split-top-bottom.png)|![](48/view-split-top-bottom.png)|![](32/view-split-top-bottom.png)|![](24/view-split-top-bottom.png)|![](22/view-split-top-bottom.png)|![](16/view-split-top-bottom.png)|
 |**view-window-new**|![](64/view-window-new.png)|![](48/view-window-new.png)|![](32/view-window-new.png)|![](24/view-window-new.png)|![](22/view-window-new.png)|![](16/view-window-new.png)|
+|**view-wrapped**|![](64/view-wrapped.png)|![](48/view-wrapped.png)|![](32/view-wrapped.png)|![](24/view-wrapped.png)|![](22/view-wrapped.png)|![](16/view-wrapped.png)|
 |**view-wrapped-symbolic**|![](64/view-wrapped-symbolic.png)|![](48/view-wrapped-symbolic.png)|![](32/view-wrapped-symbolic.png)|![](24/view-wrapped-symbolic.png)|![](22/view-wrapped-symbolic.png)|![](16/view-wrapped-symbolic.png)|
 |**visualization**|![](64/visualization.png)|![](48/visualization.png)|![](32/visualization.png)|![](24/visualization.png)|![](22/visualization.png)|![](16/visualization.png)|
 |**vmware-disabled**|![](64/vmware-disabled.png)|![](48/vmware-disabled.png)|![](32/vmware-disabled.png)|![](24/vmware-disabled.png)|![](22/vmware-disabled.png)|![](16/vmware-disabled.png)|
@@ -311,6 +312,8 @@ Only the main icons are shown here (without symlinked duplicates, in sizes from 
 |**window-restore**|![](64/window-restore.png)|![](48/window-restore.png)|![](32/window-restore.png)|![](24/window-restore.png)|![](22/window-restore.png)|![](16/window-restore.png)|
 |**window-unpin**|![](64/window-unpin.png)|![](48/window-unpin.png)|![](32/window-unpin.png)|![](24/window-unpin.png)|![](22/window-unpin.png)|![](16/window-unpin.png)|
 |**xfsm-switch-user**|![](64/xfsm-switch-user.png)|![](48/xfsm-switch-user.png)|![](32/xfsm-switch-user.png)|![](24/xfsm-switch-user.png)|![](22/xfsm-switch-user.png)|![](16/xfsm-switch-user.png)|
+|**xsi-image-crop-symbolic**|![](64/xsi-image-crop-symbolic.png)|![](48/xsi-image-crop-symbolic.png)|![](32/xsi-image-crop-symbolic.png)|![](24/xsi-image-crop-symbolic.png)|![](22/xsi-image-crop-symbolic.png)|![](16/xsi-image-crop-symbolic.png)|
+|**xsi-time-symbolic**|![](64/xsi-time-symbolic.png)|![](48/xsi-time-symbolic.png)|![](32/xsi-time-symbolic.png)|![](24/xsi-time-symbolic.png)|![](22/xsi-time-symbolic.png)|![](16/xsi-time-symbolic.png)|
 |**zoom-fit**|![](64/zoom-fit.png)|![](48/zoom-fit.png)|![](32/zoom-fit.png)|![](24/zoom-fit.png)|![](22/zoom-fit.png)|![](16/zoom-fit.png)|
 |**zoom-in**|![](64/zoom-in.png)|![](48/zoom-in.png)|![](32/zoom-in.png)|![](24/zoom-in.png)|![](22/zoom-in.png)|![](16/zoom-in.png)|
 |**zoom-original**|![](64/zoom-original.png)|![](48/zoom-original.png)|![](32/zoom-original.png)|![](24/zoom-original.png)|![](22/zoom-original.png)|![](16/zoom-original.png)|
